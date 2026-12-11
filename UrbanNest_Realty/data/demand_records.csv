@@ -1,0 +1,2001 @@
+enquiry_id,area,enquiry_date,budget_band
+DEM-00001,Hillcrest,2025-08-10,5–10 million
+DEM-00002,Lakeview,2025-07-14,Under 5 million
+DEM-00003,Lakeview,2025-05-07,20–40 million
+DEM-00004,Rivergate,2025-03-20,10–20 million
+DEM-00005,Pine Residency,2025-03-20,20–40 million
+DEM-00006,Cedar Park,2025-02-24,Under 5 million
+DEM-00007,Hillcrest,2025-08-16,10–20 million
+DEM-00008,Old Market,2025-03-09,Under 5 million
+DEM-00009,Westbrook,2025-10-13,10–20 million
+DEM-00010,Westbrook,2025-01-14,Under 5 million
+DEM-00011,Sunrise Colony,2025-11-02,10–20 million
+DEM-00012,Cedar Park,2025-07-17,Under 5 million
+DEM-00013,Westbrook,2025-02-13,20–40 million
+DEM-00014,Sunrise Colony,2025-05-05,10–20 million
+DEM-00015,Maple Heights,2025-07-14,5–10 million
+DEM-00016,Old Market,2025-05-18,10–20 million
+DEM-00017,Rivergate,2025-08-11,5–10 million
+DEM-00018,Old Market,2025-02-09,10–20 million
+DEM-00019,Hillcrest,2025-11-17,10–20 million
+DEM-00020,Lakeview,2025-08-23,Under 5 million
+DEM-00021,Old Market,2025-07-22,5–10 million
+DEM-00022,Lakeview,2025-06-18,10–20 million
+DEM-00023,Westbrook,2025-11-30,70 million+
+DEM-00024,Maple Heights,2025-06-14,10–20 million
+DEM-00025,Lakeview,2025-09-03,5–10 million
+DEM-00026,Hillcrest,2025-06-13,5–10 million
+DEM-00027,Lakeview,2025-09-09,70 million+
+DEM-00028,Pine Residency,2025-06-16,10–20 million
+DEM-00029,Greenfield,2025-07-21,10–20 million
+DEM-00030,Hillcrest,2025-04-13,10–20 million
+DEM-00031,Sunrise Colony,2025-12-16,20–40 million
+DEM-00032,Rivergate,2025-08-25,70 million+
+DEM-00033,Maple Heights,2025-05-30,40–70 million
+DEM-00034,Rivergate,2025-07-29,20–40 million
+DEM-00035,Maple Heights,2025-06-05,5–10 million
+DEM-00036,Lakeview,2025-08-05,20–40 million
+DEM-00037,Rivergate,2025-11-03,10–20 million
+DEM-00038,Cedar Park,2025-09-17,40–70 million
+DEM-00039,Greenfield,2025-08-03,10–20 million
+DEM-00040,Pine Residency,2025-07-04,20–40 million
+DEM-00041,Greenfield,2025-11-01,20–40 million
+DEM-00042,Rivergate,2025-05-08,20–40 million
+DEM-00043,Cedar Park,2025-11-28,20–40 million
+DEM-00044,Sunrise Colony,2025-11-27,20–40 million
+DEM-00045,Cedar Park,2025-06-19,70 million+
+DEM-00046,Westbrook,2025-01-06,Under 5 million
+DEM-00047,Old Market,2025-09-23,10–20 million
+DEM-00048,Lakeview,2025-04-24,10–20 million
+DEM-00049,Cedar Park,2025-12-14,10–20 million
+DEM-00050,Sunrise Colony,2025-06-26,70 million+
+DEM-00051,Westbrook,2025-06-01,10–20 million
+DEM-00052,Hillcrest,2025-03-01,40–70 million
+DEM-00053,Pine Residency,2025-06-28,5–10 million
+DEM-00054,Westbrook,2025-04-16,10–20 million
+DEM-00055,Cedar Park,2025-02-19,10–20 million
+DEM-00056,Pine Residency,2025-06-13,Under 5 million
+DEM-00057,Rivergate,2025-12-30,Under 5 million
+DEM-00058,Greenfield,2025-11-28,Under 5 million
+DEM-00059,Pine Residency,2025-05-05,10–20 million
+DEM-00060,Sunrise Colony,2025-06-19,10–20 million
+DEM-00061,Hillcrest,2025-04-29,20–40 million
+DEM-00062,Lakeview,2025-04-06,20–40 million
+DEM-00063,Westbrook,2025-01-15,20–40 million
+DEM-00064,Greenfield,2025-08-19,10–20 million
+DEM-00065,Cedar Park,2025-12-27,5–10 million
+DEM-00066,Old Market,2025-12-27,20–40 million
+DEM-00067,Rivergate,2025-02-22,20–40 million
+DEM-00068,Sunrise Colony,2025-07-07,5–10 million
+DEM-00069,Westbrook,2025-05-15,20–40 million
+DEM-00070,Westbrook,2025-11-24,5–10 million
+DEM-00071,Cedar Park,2025-07-20,10–20 million
+DEM-00072,Cedar Park,2025-08-23,20–40 million
+DEM-00073,Greenfield,2025-12-28,20–40 million
+DEM-00074,Hillcrest,2025-10-30,Under 5 million
+DEM-00075,Maple Heights,2025-03-02,5–10 million
+DEM-00076,Maple Heights,2025-07-11,20–40 million
+DEM-00077,Sunrise Colony,2025-08-03,10–20 million
+DEM-00078,Sunrise Colony,2025-08-05,5–10 million
+DEM-00079,Lakeview,2025-12-22,40–70 million
+DEM-00080,Hillcrest,2025-03-30,10–20 million
+DEM-00081,Westbrook,2025-03-13,5–10 million
+DEM-00082,Greenfield,2025-11-14,Under 5 million
+DEM-00083,Cedar Park,2025-01-05,10–20 million
+DEM-00084,Maple Heights,2025-07-16,70 million+
+DEM-00085,Sunrise Colony,2025-09-11,10–20 million
+DEM-00086,Westbrook,2025-12-30,40–70 million
+DEM-00087,Westbrook,2025-02-12,10–20 million
+DEM-00088,Pine Residency,2025-04-23,5–10 million
+DEM-00089,Old Market,2025-10-03,5–10 million
+DEM-00090,Pine Residency,2025-10-17,20–40 million
+DEM-00091,Pine Residency,2025-10-09,10–20 million
+DEM-00092,Sunrise Colony,2025-05-18,20–40 million
+DEM-00093,Greenfield,2025-07-07,10–20 million
+DEM-00094,Pine Residency,2025-08-14,10–20 million
+DEM-00095,Hillcrest,2025-02-22,20–40 million
+DEM-00096,Lakeview,2025-05-07,5–10 million
+DEM-00097,Hillcrest,2025-08-19,5–10 million
+DEM-00098,Greenfield,2025-02-14,10–20 million
+DEM-00099,Hillcrest,2025-05-02,5–10 million
+DEM-00100,Pine Residency,2025-12-19,10–20 million
+DEM-00101,Pine Residency,2025-11-20,10–20 million
+DEM-00102,Lakeview,2025-04-16,40–70 million
+DEM-00103,Greenfield,2025-10-19,10–20 million
+DEM-00104,Old Market,2025-10-03,5–10 million
+DEM-00105,Hillcrest,2025-05-30,5–10 million
+DEM-00106,Old Market,2025-09-21,70 million+
+DEM-00107,Lakeview,2025-02-18,5–10 million
+DEM-00108,Pine Residency,2025-07-30,40–70 million
+DEM-00109,Hillcrest,2025-12-02,5–10 million
+DEM-00110,Greenfield,2025-05-08,5–10 million
+DEM-00111,Cedar Park,2025-05-07,20–40 million
+DEM-00112,Lakeview,2025-09-08,5–10 million
+DEM-00113,Lakeview,2025-11-18,10–20 million
+DEM-00114,Westbrook,2025-11-21,20–40 million
+DEM-00115,Pine Residency,2025-07-26,10–20 million
+DEM-00116,Old Market,2025-07-08,10–20 million
+DEM-00117,Westbrook,2025-10-25,Under 5 million
+DEM-00118,Pine Residency,2025-02-17,20–40 million
+DEM-00119,Westbrook,2025-12-07,20–40 million
+DEM-00120,Greenfield,2025-10-01,10–20 million
+DEM-00121,Hillcrest,2025-04-19,10–20 million
+DEM-00122,Cedar Park,2025-05-26,5–10 million
+DEM-00123,Sunrise Colony,2025-10-17,40–70 million
+DEM-00124,Pine Residency,2025-12-16,20–40 million
+DEM-00125,Rivergate,2025-11-17,20–40 million
+DEM-00126,Westbrook,2025-03-05,40–70 million
+DEM-00127,Maple Heights,2025-08-22,Under 5 million
+DEM-00128,Hillcrest,2025-04-14,70 million+
+DEM-00129,Hillcrest,2025-11-29,5–10 million
+DEM-00130,Greenfield,2025-05-21,Under 5 million
+DEM-00131,Cedar Park,2025-02-12,10–20 million
+DEM-00132,Hillcrest,2025-03-26,Under 5 million
+DEM-00133,Lakeview,2025-12-25,20–40 million
+DEM-00134,Westbrook,2025-02-16,20–40 million
+DEM-00135,Rivergate,2025-09-02,Under 5 million
+DEM-00136,Lakeview,2025-09-23,20–40 million
+DEM-00137,Rivergate,2025-12-23,10–20 million
+DEM-00138,Maple Heights,2025-08-05,20–40 million
+DEM-00139,Westbrook,2025-04-28,10–20 million
+DEM-00140,Pine Residency,2025-02-22,Under 5 million
+DEM-00141,Cedar Park,2025-06-03,5–10 million
+DEM-00142,Pine Residency,2025-03-10,20–40 million
+DEM-00143,Lakeview,2025-02-05,10–20 million
+DEM-00144,Rivergate,2025-11-29,5–10 million
+DEM-00145,Cedar Park,2025-04-20,20–40 million
+DEM-00146,Maple Heights,2025-07-30,20–40 million
+DEM-00147,Westbrook,2025-04-22,Under 5 million
+DEM-00148,Rivergate,2025-03-05,10–20 million
+DEM-00149,Cedar Park,2025-08-08,5–10 million
+DEM-00150,Maple Heights,2025-05-22,20–40 million
+DEM-00151,Old Market,2025-11-04,10–20 million
+DEM-00152,Lakeview,2025-12-20,Under 5 million
+DEM-00153,Greenfield,2025-06-04,5–10 million
+DEM-00154,Lakeview,2025-04-07,20–40 million
+DEM-00155,Old Market,2025-01-28,20–40 million
+DEM-00156,Pine Residency,2025-05-03,10–20 million
+DEM-00157,Maple Heights,2025-09-13,20–40 million
+DEM-00158,Rivergate,2025-01-07,70 million+
+DEM-00159,Hillcrest,2025-03-09,10–20 million
+DEM-00160,Greenfield,2025-08-04,10–20 million
+DEM-00161,Lakeview,2025-08-30,70 million+
+DEM-00162,Pine Residency,2025-01-09,10–20 million
+DEM-00163,Rivergate,2025-04-21,Under 5 million
+DEM-00164,Rivergate,2025-07-23,10–20 million
+DEM-00165,Lakeview,2025-09-14,20–40 million
+DEM-00166,Westbrook,2025-07-25,Under 5 million
+DEM-00167,Sunrise Colony,2025-11-12,5–10 million
+DEM-00168,Rivergate,2025-02-10,10–20 million
+DEM-00169,Maple Heights,2025-03-21,10–20 million
+DEM-00170,Cedar Park,2025-11-21,20–40 million
+DEM-00171,Lakeview,2025-11-26,Under 5 million
+DEM-00172,Pine Residency,2025-05-03,Under 5 million
+DEM-00173,Rivergate,2025-08-11,Under 5 million
+DEM-00174,Lakeview,2025-01-29,5–10 million
+DEM-00175,Pine Residency,2025-03-31,Under 5 million
+DEM-00176,Pine Residency,2025-12-26,Under 5 million
+DEM-00177,Westbrook,2025-06-27,10–20 million
+DEM-00178,Pine Residency,2025-05-13,5–10 million
+DEM-00179,Maple Heights,2025-05-18,20–40 million
+DEM-00180,Maple Heights,2025-01-16,5–10 million
+DEM-00181,Westbrook,2025-09-26,Under 5 million
+DEM-00182,Pine Residency,2025-10-23,20–40 million
+DEM-00183,Westbrook,2025-09-19,10–20 million
+DEM-00184,Sunrise Colony,2025-10-18,5–10 million
+DEM-00185,Maple Heights,2025-02-22,40–70 million
+DEM-00186,Lakeview,2025-03-01,5–10 million
+DEM-00187,Sunrise Colony,2025-01-23,40–70 million
+DEM-00188,Rivergate,2025-01-24,10–20 million
+DEM-00189,Cedar Park,2025-03-18,5–10 million
+DEM-00190,Hillcrest,2025-01-19,10–20 million
+DEM-00191,Hillcrest,2025-12-02,10–20 million
+DEM-00192,Cedar Park,2025-08-02,40–70 million
+DEM-00193,Cedar Park,2025-02-09,10–20 million
+DEM-00194,Maple Heights,2025-12-11,40–70 million
+DEM-00195,Maple Heights,2025-09-22,70 million+
+DEM-00196,Hillcrest,2025-02-05,40–70 million
+DEM-00197,Greenfield,2025-06-09,5–10 million
+DEM-00198,Sunrise Colony,2025-01-05,10–20 million
+DEM-00199,Old Market,2025-06-05,20–40 million
+DEM-00200,Old Market,2025-07-08,10–20 million
+DEM-00201,Westbrook,2025-04-11,20–40 million
+DEM-00202,Sunrise Colony,2025-05-06,5–10 million
+DEM-00203,Hillcrest,2025-01-13,5–10 million
+DEM-00204,Cedar Park,2025-12-22,40–70 million
+DEM-00205,Hillcrest,2025-01-01,20–40 million
+DEM-00206,Cedar Park,2025-06-07,Under 5 million
+DEM-00207,Sunrise Colony,2025-05-02,10–20 million
+DEM-00208,Hillcrest,2025-03-14,20–40 million
+DEM-00209,Rivergate,2025-04-29,40–70 million
+DEM-00210,Sunrise Colony,2025-12-25,40–70 million
+DEM-00211,Westbrook,2025-02-13,10–20 million
+DEM-00212,Sunrise Colony,2025-11-23,40–70 million
+DEM-00213,Rivergate,2025-10-18,Under 5 million
+DEM-00214,Lakeview,2025-03-08,5–10 million
+DEM-00215,Old Market,2025-06-11,40–70 million
+DEM-00216,Cedar Park,2025-06-17,5–10 million
+DEM-00217,Old Market,2025-02-08,70 million+
+DEM-00218,Maple Heights,2025-10-27,Under 5 million
+DEM-00219,Rivergate,2025-08-19,10–20 million
+DEM-00220,Cedar Park,2025-10-02,10–20 million
+DEM-00221,Pine Residency,2025-08-20,5–10 million
+DEM-00222,Old Market,2025-03-03,Under 5 million
+DEM-00223,Greenfield,2025-06-05,40–70 million
+DEM-00224,Pine Residency,2025-01-21,5–10 million
+DEM-00225,Greenfield,2025-03-17,Under 5 million
+DEM-00226,Old Market,2025-07-02,10–20 million
+DEM-00227,Rivergate,2025-06-03,5–10 million
+DEM-00228,Hillcrest,2025-01-16,70 million+
+DEM-00229,Greenfield,2025-10-12,20–40 million
+DEM-00230,Old Market,2025-08-25,Under 5 million
+DEM-00231,Pine Residency,2025-03-04,Under 5 million
+DEM-00232,Greenfield,2025-04-24,5–10 million
+DEM-00233,Greenfield,2025-07-10,20–40 million
+DEM-00234,Hillcrest,2025-02-13,10–20 million
+DEM-00235,Old Market,2025-02-08,Under 5 million
+DEM-00236,Rivergate,2025-11-27,10–20 million
+DEM-00237,Maple Heights,2025-06-19,5–10 million
+DEM-00238,Hillcrest,2025-01-26,5–10 million
+DEM-00239,Sunrise Colony,2025-07-22,10–20 million
+DEM-00240,Cedar Park,2025-08-07,5–10 million
+DEM-00241,Maple Heights,2025-04-06,5–10 million
+DEM-00242,Westbrook,2025-03-18,Under 5 million
+DEM-00243,Lakeview,2025-05-06,20–40 million
+DEM-00244,Westbrook,2025-10-09,10–20 million
+DEM-00245,Rivergate,2025-07-16,5–10 million
+DEM-00246,Maple Heights,2025-09-27,5–10 million
+DEM-00247,Hillcrest,2025-10-06,20–40 million
+DEM-00248,Hillcrest,2025-07-03,10–20 million
+DEM-00249,Pine Residency,2025-06-26,40–70 million
+DEM-00250,Sunrise Colony,2025-07-18,5–10 million
+DEM-00251,Rivergate,2025-11-02,5–10 million
+DEM-00252,Hillcrest,2025-05-24,Under 5 million
+DEM-00253,Hillcrest,2025-09-29,10–20 million
+DEM-00254,Sunrise Colony,2025-04-30,70 million+
+DEM-00255,Rivergate,2025-12-03,5–10 million
+DEM-00256,Sunrise Colony,2025-01-29,20–40 million
+DEM-00257,Hillcrest,2025-10-22,40–70 million
+DEM-00258,Pine Residency,2025-07-01,70 million+
+DEM-00259,Hillcrest,2025-03-30,5–10 million
+DEM-00260,Lakeview,2025-12-24,10–20 million
+DEM-00261,Lakeview,2025-12-27,20–40 million
+DEM-00262,Hillcrest,2025-10-16,5–10 million
+DEM-00263,Hillcrest,2025-09-10,10–20 million
+DEM-00264,Maple Heights,2025-01-20,Under 5 million
+DEM-00265,Old Market,2025-04-23,Under 5 million
+DEM-00266,Westbrook,2025-06-19,40–70 million
+DEM-00267,Maple Heights,2025-03-08,10–20 million
+DEM-00268,Maple Heights,2025-06-15,Under 5 million
+DEM-00269,Maple Heights,2025-12-27,40–70 million
+DEM-00270,Pine Residency,2025-09-27,40–70 million
+DEM-00271,Hillcrest,2025-07-11,20–40 million
+DEM-00272,Lakeview,2025-10-28,Under 5 million
+DEM-00273,Old Market,2025-03-11,70 million+
+DEM-00274,Pine Residency,2025-08-12,20–40 million
+DEM-00275,Hillcrest,2025-11-29,5–10 million
+DEM-00276,Pine Residency,2025-10-15,20–40 million
+DEM-00277,Hillcrest,2025-07-02,5–10 million
+DEM-00278,Lakeview,2025-03-31,10–20 million
+DEM-00279,Pine Residency,2025-05-31,5–10 million
+DEM-00280,Pine Residency,2025-12-26,70 million+
+DEM-00281,Cedar Park,2025-10-18,Under 5 million
+DEM-00282,Lakeview,2025-11-10,5–10 million
+DEM-00283,Sunrise Colony,2025-09-12,5–10 million
+DEM-00284,Pine Residency,2025-05-02,10–20 million
+DEM-00285,Cedar Park,2025-11-22,40–70 million
+DEM-00286,Rivergate,2025-12-29,20–40 million
+DEM-00287,Pine Residency,2025-06-21,10–20 million
+DEM-00288,Old Market,2025-05-08,20–40 million
+DEM-00289,Cedar Park,2025-02-25,20–40 million
+DEM-00290,Rivergate,2025-08-13,20–40 million
+DEM-00291,Hillcrest,2025-07-31,10–20 million
+DEM-00292,Cedar Park,2025-10-07,10–20 million
+DEM-00293,Greenfield,2025-10-23,20–40 million
+DEM-00294,Lakeview,2025-03-25,10–20 million
+DEM-00295,Pine Residency,2025-01-18,5–10 million
+DEM-00296,Cedar Park,2025-02-23,Under 5 million
+DEM-00297,Maple Heights,2025-07-12,5–10 million
+DEM-00298,Rivergate,2025-02-17,5–10 million
+DEM-00299,Hillcrest,2025-09-05,20–40 million
+DEM-00300,Westbrook,2025-12-01,5–10 million
+DEM-00301,Greenfield,2025-03-22,Under 5 million
+DEM-00302,Cedar Park,2025-04-08,10–20 million
+DEM-00303,Sunrise Colony,2025-10-04,5–10 million
+DEM-00304,Old Market,2025-05-02,Under 5 million
+DEM-00305,Cedar Park,2025-10-09,40–70 million
+DEM-00306,Maple Heights,2025-07-04,Under 5 million
+DEM-00307,Rivergate,2025-12-05,20–40 million
+DEM-00308,Westbrook,2025-02-19,Under 5 million
+DEM-00309,Maple Heights,2025-05-30,70 million+
+DEM-00310,Westbrook,2025-03-01,5–10 million
+DEM-00311,Cedar Park,2025-09-08,40–70 million
+DEM-00312,Old Market,2025-11-25,10–20 million
+DEM-00313,Maple Heights,2025-07-15,10–20 million
+DEM-00314,Westbrook,2025-05-15,10–20 million
+DEM-00315,Old Market,2025-05-18,10–20 million
+DEM-00316,Maple Heights,2025-12-23,20–40 million
+DEM-00317,Rivergate,2025-06-26,20–40 million
+DEM-00318,Westbrook,2025-10-29,5–10 million
+DEM-00319,Rivergate,2025-07-18,40–70 million
+DEM-00320,Westbrook,2025-10-02,20–40 million
+DEM-00321,Hillcrest,2025-10-21,40–70 million
+DEM-00322,Westbrook,2025-02-10,10–20 million
+DEM-00323,Greenfield,2025-01-18,10–20 million
+DEM-00324,Hillcrest,2025-10-20,20–40 million
+DEM-00325,Lakeview,2025-03-03,70 million+
+DEM-00326,Westbrook,2025-03-27,70 million+
+DEM-00327,Greenfield,2025-03-06,Under 5 million
+DEM-00328,Rivergate,2025-12-16,10–20 million
+DEM-00329,Hillcrest,2025-11-18,5–10 million
+DEM-00330,Lakeview,2025-06-13,40–70 million
+DEM-00331,Hillcrest,2025-02-04,Under 5 million
+DEM-00332,Sunrise Colony,2025-10-10,5–10 million
+DEM-00333,Old Market,2025-08-23,40–70 million
+DEM-00334,Rivergate,2025-12-25,20–40 million
+DEM-00335,Sunrise Colony,2025-08-03,Under 5 million
+DEM-00336,Maple Heights,2025-10-18,10–20 million
+DEM-00337,Pine Residency,2025-02-21,40–70 million
+DEM-00338,Sunrise Colony,2025-02-21,20–40 million
+DEM-00339,Greenfield,2025-06-26,40–70 million
+DEM-00340,Old Market,2025-12-02,10–20 million
+DEM-00341,Lakeview,2025-01-20,5–10 million
+DEM-00342,Cedar Park,2025-11-13,10–20 million
+DEM-00343,Lakeview,2025-01-20,10–20 million
+DEM-00344,Greenfield,2025-12-20,5–10 million
+DEM-00345,Pine Residency,2025-05-18,40–70 million
+DEM-00346,Rivergate,2025-06-05,5–10 million
+DEM-00347,Greenfield,2025-12-23,20–40 million
+DEM-00348,Hillcrest,2025-04-27,5–10 million
+DEM-00349,Hillcrest,2025-08-15,20–40 million
+DEM-00350,Cedar Park,2025-08-02,10–20 million
+DEM-00351,Rivergate,2025-08-15,5–10 million
+DEM-00352,Greenfield,2025-09-06,20–40 million
+DEM-00353,Greenfield,2025-01-29,10–20 million
+DEM-00354,Maple Heights,2025-06-09,20–40 million
+DEM-00355,Cedar Park,2025-09-26,40–70 million
+DEM-00356,Rivergate,2025-04-09,40–70 million
+DEM-00357,Maple Heights,2025-01-30,5–10 million
+DEM-00358,Westbrook,2025-07-04,20–40 million
+DEM-00359,Old Market,2025-08-26,10–20 million
+DEM-00360,Lakeview,2025-03-05,20–40 million
+DEM-00361,Old Market,2025-09-08,10–20 million
+DEM-00362,Maple Heights,2025-08-31,10–20 million
+DEM-00363,Cedar Park,2025-03-25,40–70 million
+DEM-00364,Old Market,2025-12-19,Under 5 million
+DEM-00365,Rivergate,2025-01-26,5–10 million
+DEM-00366,Sunrise Colony,2025-04-20,40–70 million
+DEM-00367,Lakeview,2025-12-13,5–10 million
+DEM-00368,Lakeview,2025-09-20,Under 5 million
+DEM-00369,Pine Residency,2025-12-16,Under 5 million
+DEM-00370,Hillcrest,2025-11-28,5–10 million
+DEM-00371,Pine Residency,2025-04-25,5–10 million
+DEM-00372,Greenfield,2025-06-06,20–40 million
+DEM-00373,Pine Residency,2025-05-21,10–20 million
+DEM-00374,Cedar Park,2025-06-28,10–20 million
+DEM-00375,Old Market,2025-06-04,20–40 million
+DEM-00376,Greenfield,2025-07-23,10–20 million
+DEM-00377,Rivergate,2025-12-06,70 million+
+DEM-00378,Greenfield,2025-10-15,20–40 million
+DEM-00379,Lakeview,2025-06-02,20–40 million
+DEM-00380,Westbrook,2025-06-22,70 million+
+DEM-00381,Lakeview,2025-05-22,5–10 million
+DEM-00382,Pine Residency,2025-11-30,5–10 million
+DEM-00383,Maple Heights,2025-05-04,40–70 million
+DEM-00384,Greenfield,2025-11-04,10–20 million
+DEM-00385,Cedar Park,2025-03-13,20–40 million
+DEM-00386,Lakeview,2025-06-01,5–10 million
+DEM-00387,Westbrook,2025-07-18,20–40 million
+DEM-00388,Sunrise Colony,2025-10-20,40–70 million
+DEM-00389,Cedar Park,2025-04-24,20–40 million
+DEM-00390,Lakeview,2025-09-01,40–70 million
+DEM-00391,Lakeview,2025-09-17,5–10 million
+DEM-00392,Maple Heights,2025-12-03,40–70 million
+DEM-00393,Maple Heights,2025-02-19,10–20 million
+DEM-00394,Pine Residency,2025-10-14,20–40 million
+DEM-00395,Maple Heights,2025-12-15,40–70 million
+DEM-00396,Lakeview,2025-04-24,10–20 million
+DEM-00397,Pine Residency,2025-06-07,10–20 million
+DEM-00398,Greenfield,2025-07-10,5–10 million
+DEM-00399,Old Market,2025-03-02,10–20 million
+DEM-00400,Greenfield,2025-10-26,10–20 million
+DEM-00401,Lakeview,2025-08-30,40–70 million
+DEM-00402,Sunrise Colony,2025-12-15,10–20 million
+DEM-00403,Old Market,2025-01-28,40–70 million
+DEM-00404,Maple Heights,2025-04-13,10–20 million
+DEM-00405,Hillcrest,2025-08-23,5–10 million
+DEM-00406,Greenfield,2025-04-03,20–40 million
+DEM-00407,Westbrook,2025-11-20,70 million+
+DEM-00408,Cedar Park,2025-01-30,Under 5 million
+DEM-00409,Old Market,2025-03-28,10–20 million
+DEM-00410,Maple Heights,2025-02-15,5–10 million
+DEM-00411,Westbrook,2025-08-08,10–20 million
+DEM-00412,Hillcrest,2025-07-16,Under 5 million
+DEM-00413,Sunrise Colony,2025-07-11,70 million+
+DEM-00414,Greenfield,2025-09-29,5–10 million
+DEM-00415,Lakeview,2025-11-17,20–40 million
+DEM-00416,Old Market,2025-06-26,5–10 million
+DEM-00417,Rivergate,2025-09-15,10–20 million
+DEM-00418,Maple Heights,2025-01-24,5–10 million
+DEM-00419,Old Market,2025-09-24,10–20 million
+DEM-00420,Cedar Park,2025-12-18,70 million+
+DEM-00421,Cedar Park,2025-09-08,10–20 million
+DEM-00422,Maple Heights,2025-07-26,Under 5 million
+DEM-00423,Old Market,2025-03-09,5–10 million
+DEM-00424,Rivergate,2025-09-16,5–10 million
+DEM-00425,Cedar Park,2025-11-30,20–40 million
+DEM-00426,Cedar Park,2025-11-24,5–10 million
+DEM-00427,Sunrise Colony,2025-01-25,10–20 million
+DEM-00428,Rivergate,2025-02-25,20–40 million
+DEM-00429,Rivergate,2025-12-20,Under 5 million
+DEM-00430,Westbrook,2025-03-05,10–20 million
+DEM-00431,Westbrook,2025-03-20,5–10 million
+DEM-00432,Lakeview,2025-01-05,5–10 million
+DEM-00433,Lakeview,2025-12-06,10–20 million
+DEM-00434,Lakeview,2025-12-25,5–10 million
+DEM-00435,Greenfield,2025-02-23,10–20 million
+DEM-00436,Lakeview,2025-05-25,Under 5 million
+DEM-00437,Rivergate,2025-04-12,10–20 million
+DEM-00438,Pine Residency,2025-09-25,70 million+
+DEM-00439,Cedar Park,2025-07-29,5–10 million
+DEM-00440,Rivergate,2025-09-12,40–70 million
+DEM-00441,Lakeview,2025-09-04,5–10 million
+DEM-00442,Rivergate,2025-12-10,Under 5 million
+DEM-00443,Maple Heights,2025-10-21,20–40 million
+DEM-00444,Maple Heights,2025-02-16,20–40 million
+DEM-00445,Rivergate,2025-02-21,40–70 million
+DEM-00446,Lakeview,2025-08-22,70 million+
+DEM-00447,Old Market,2025-08-26,Under 5 million
+DEM-00448,Greenfield,2025-01-21,40–70 million
+DEM-00449,Cedar Park,2025-12-13,5–10 million
+DEM-00450,Pine Residency,2025-02-18,40–70 million
+DEM-00451,Greenfield,2025-01-05,40–70 million
+DEM-00452,Lakeview,2025-03-29,5–10 million
+DEM-00453,Hillcrest,2025-11-15,5–10 million
+DEM-00454,Pine Residency,2025-07-10,40–70 million
+DEM-00455,Maple Heights,2025-07-25,10–20 million
+DEM-00456,Westbrook,2025-07-17,20–40 million
+DEM-00457,Westbrook,2025-08-04,20–40 million
+DEM-00458,Pine Residency,2025-02-27,5–10 million
+DEM-00459,Pine Residency,2025-03-23,Under 5 million
+DEM-00460,Hillcrest,2025-09-05,20–40 million
+DEM-00461,Lakeview,2025-04-03,20–40 million
+DEM-00462,Pine Residency,2025-11-10,Under 5 million
+DEM-00463,Lakeview,2025-03-08,10–20 million
+DEM-00464,Westbrook,2025-07-30,10–20 million
+DEM-00465,Rivergate,2025-12-02,5–10 million
+DEM-00466,Pine Residency,2025-12-14,10–20 million
+DEM-00467,Pine Residency,2025-10-17,5–10 million
+DEM-00468,Hillcrest,2025-06-23,10–20 million
+DEM-00469,Lakeview,2025-11-13,Under 5 million
+DEM-00470,Lakeview,2025-05-08,10–20 million
+DEM-00471,Lakeview,2025-11-25,10–20 million
+DEM-00472,Greenfield,2025-10-13,40–70 million
+DEM-00473,Lakeview,2025-01-06,20–40 million
+DEM-00474,Maple Heights,2025-08-29,40–70 million
+DEM-00475,Greenfield,2025-02-08,20–40 million
+DEM-00476,Cedar Park,2025-06-19,70 million+
+DEM-00477,Rivergate,2025-04-25,10–20 million
+DEM-00478,Cedar Park,2025-05-01,Under 5 million
+DEM-00479,Westbrook,2025-10-21,10–20 million
+DEM-00480,Greenfield,2025-08-17,5–10 million
+DEM-00481,Hillcrest,2025-12-01,Under 5 million
+DEM-00482,Cedar Park,2025-01-19,10–20 million
+DEM-00483,Rivergate,2025-02-16,20–40 million
+DEM-00484,Hillcrest,2025-11-23,5–10 million
+DEM-00485,Sunrise Colony,2025-04-16,20–40 million
+DEM-00486,Westbrook,2025-06-24,10–20 million
+DEM-00487,Rivergate,2025-04-25,40–70 million
+DEM-00488,Cedar Park,2025-11-14,10–20 million
+DEM-00489,Pine Residency,2025-07-06,20–40 million
+DEM-00490,Maple Heights,2025-12-04,5–10 million
+DEM-00491,Cedar Park,2025-11-21,70 million+
+DEM-00492,Old Market,2025-09-25,10–20 million
+DEM-00493,Rivergate,2025-03-26,10–20 million
+DEM-00494,Greenfield,2025-07-29,Under 5 million
+DEM-00495,Lakeview,2025-04-07,5–10 million
+DEM-00496,Greenfield,2025-04-21,10–20 million
+DEM-00497,Pine Residency,2025-06-23,Under 5 million
+DEM-00498,Westbrook,2025-11-21,40–70 million
+DEM-00499,Lakeview,2025-08-19,10–20 million
+DEM-00500,Lakeview,2025-09-16,5–10 million
+DEM-00501,Westbrook,2025-09-29,20–40 million
+DEM-00502,Sunrise Colony,2025-08-10,40–70 million
+DEM-00503,Westbrook,2025-09-18,20–40 million
+DEM-00504,Hillcrest,2025-12-21,10–20 million
+DEM-00505,Pine Residency,2025-03-07,Under 5 million
+DEM-00506,Lakeview,2025-11-07,40–70 million
+DEM-00507,Sunrise Colony,2025-07-16,10–20 million
+DEM-00508,Lakeview,2025-12-21,20–40 million
+DEM-00509,Old Market,2025-06-25,70 million+
+DEM-00510,Westbrook,2025-03-10,5–10 million
+DEM-00511,Lakeview,2025-09-20,5–10 million
+DEM-00512,Pine Residency,2025-06-10,20–40 million
+DEM-00513,Hillcrest,2025-11-20,5–10 million
+DEM-00514,Maple Heights,2025-05-29,20–40 million
+DEM-00515,Hillcrest,2025-03-09,70 million+
+DEM-00516,Lakeview,2025-04-02,10–20 million
+DEM-00517,Lakeview,2025-06-15,20–40 million
+DEM-00518,Pine Residency,2025-10-15,10–20 million
+DEM-00519,Sunrise Colony,2025-12-08,20–40 million
+DEM-00520,Lakeview,2025-10-01,5–10 million
+DEM-00521,Greenfield,2025-01-07,10–20 million
+DEM-00522,Rivergate,2025-03-16,Under 5 million
+DEM-00523,Rivergate,2025-05-17,20–40 million
+DEM-00524,Maple Heights,2025-05-27,20–40 million
+DEM-00525,Maple Heights,2025-02-01,20–40 million
+DEM-00526,Old Market,2025-10-05,Under 5 million
+DEM-00527,Greenfield,2025-02-22,20–40 million
+DEM-00528,Lakeview,2025-10-15,40–70 million
+DEM-00529,Pine Residency,2025-10-15,10–20 million
+DEM-00530,Sunrise Colony,2025-12-23,5–10 million
+DEM-00531,Lakeview,2025-07-15,10–20 million
+DEM-00532,Hillcrest,2025-12-17,5–10 million
+DEM-00533,Sunrise Colony,2025-01-07,20–40 million
+DEM-00534,Maple Heights,2025-08-15,40–70 million
+DEM-00535,Hillcrest,2025-12-27,20–40 million
+DEM-00536,Cedar Park,2025-10-29,10–20 million
+DEM-00537,Lakeview,2025-04-10,5–10 million
+DEM-00538,Maple Heights,2025-12-16,Under 5 million
+DEM-00539,Hillcrest,2025-09-21,Under 5 million
+DEM-00540,Rivergate,2025-05-23,10–20 million
+DEM-00541,Maple Heights,2025-10-27,40–70 million
+DEM-00542,Rivergate,2025-08-27,20–40 million
+DEM-00543,Maple Heights,2025-03-20,40–70 million
+DEM-00544,Lakeview,2025-11-17,20–40 million
+DEM-00545,Lakeview,2025-09-09,20–40 million
+DEM-00546,Sunrise Colony,2025-02-07,20–40 million
+DEM-00547,Cedar Park,2025-04-23,70 million+
+DEM-00548,Sunrise Colony,2025-09-16,5–10 million
+DEM-00549,Sunrise Colony,2025-07-26,Under 5 million
+DEM-00550,Old Market,2025-04-20,20–40 million
+DEM-00551,Cedar Park,2025-05-31,5–10 million
+DEM-00552,Pine Residency,2025-09-29,10–20 million
+DEM-00553,Sunrise Colony,2025-11-29,Under 5 million
+DEM-00554,Lakeview,2025-08-17,5–10 million
+DEM-00555,Lakeview,2025-11-15,5–10 million
+DEM-00556,Rivergate,2025-06-14,10–20 million
+DEM-00557,Pine Residency,2025-02-28,10–20 million
+DEM-00558,Sunrise Colony,2025-05-25,Under 5 million
+DEM-00559,Sunrise Colony,2025-07-11,10–20 million
+DEM-00560,Sunrise Colony,2025-09-07,Under 5 million
+DEM-00561,Hillcrest,2025-04-09,5–10 million
+DEM-00562,Rivergate,2025-02-19,5–10 million
+DEM-00563,Hillcrest,2025-10-03,10–20 million
+DEM-00564,Lakeview,2025-04-18,20–40 million
+DEM-00565,Pine Residency,2025-12-17,10–20 million
+DEM-00566,Rivergate,2025-10-03,40–70 million
+DEM-00567,Greenfield,2025-08-11,20–40 million
+DEM-00568,Hillcrest,2025-12-18,5–10 million
+DEM-00569,Westbrook,2025-06-19,Under 5 million
+DEM-00570,Rivergate,2025-04-02,20–40 million
+DEM-00571,Sunrise Colony,2025-10-22,40–70 million
+DEM-00572,Hillcrest,2025-07-28,10–20 million
+DEM-00573,Lakeview,2025-08-10,5–10 million
+DEM-00574,Cedar Park,2025-03-02,10–20 million
+DEM-00575,Lakeview,2025-11-13,Under 5 million
+DEM-00576,Pine Residency,2025-01-24,20–40 million
+DEM-00577,Rivergate,2025-09-15,Under 5 million
+DEM-00578,Pine Residency,2025-06-04,10–20 million
+DEM-00579,Old Market,2025-08-13,10–20 million
+DEM-00580,Greenfield,2025-01-16,10–20 million
+DEM-00581,Sunrise Colony,2025-03-11,20–40 million
+DEM-00582,Pine Residency,2025-10-07,5–10 million
+DEM-00583,Lakeview,2025-06-02,20–40 million
+DEM-00584,Hillcrest,2025-11-28,10–20 million
+DEM-00585,Hillcrest,2025-10-11,40–70 million
+DEM-00586,Maple Heights,2025-01-22,Under 5 million
+DEM-00587,Lakeview,2025-10-03,10–20 million
+DEM-00588,Rivergate,2025-04-18,20–40 million
+DEM-00589,Hillcrest,2025-06-26,5–10 million
+DEM-00590,Hillcrest,2025-09-20,5–10 million
+DEM-00591,Maple Heights,2025-11-12,40–70 million
+DEM-00592,Maple Heights,2025-04-03,20–40 million
+DEM-00593,Sunrise Colony,2025-01-28,40–70 million
+DEM-00594,Hillcrest,2025-10-09,10–20 million
+DEM-00595,Sunrise Colony,2025-05-29,20–40 million
+DEM-00596,Old Market,2025-04-12,20–40 million
+DEM-00597,Westbrook,2025-06-19,10–20 million
+DEM-00598,Lakeview,2025-05-01,Under 5 million
+DEM-00599,Lakeview,2025-04-10,5–10 million
+DEM-00600,Westbrook,2025-11-12,20–40 million
+DEM-00601,Lakeview,2025-03-20,10–20 million
+DEM-00602,Cedar Park,2025-06-11,70 million+
+DEM-00603,Maple Heights,2025-06-10,5–10 million
+DEM-00604,Old Market,2025-11-25,10–20 million
+DEM-00605,Greenfield,2025-03-10,20–40 million
+DEM-00606,Cedar Park,2025-09-03,10–20 million
+DEM-00607,Cedar Park,2025-06-06,10–20 million
+DEM-00608,Rivergate,2025-11-27,10–20 million
+DEM-00609,Greenfield,2025-03-13,40–70 million
+DEM-00610,Maple Heights,2025-11-17,Under 5 million
+DEM-00611,Rivergate,2025-01-10,40–70 million
+DEM-00612,Lakeview,2025-10-25,10–20 million
+DEM-00613,Pine Residency,2025-04-19,40–70 million
+DEM-00614,Sunrise Colony,2025-10-06,40–70 million
+DEM-00615,Sunrise Colony,2025-12-01,20–40 million
+DEM-00616,Cedar Park,2025-04-25,40–70 million
+DEM-00617,Lakeview,2025-05-29,5–10 million
+DEM-00618,Sunrise Colony,2025-02-16,10–20 million
+DEM-00619,Sunrise Colony,2025-12-06,5–10 million
+DEM-00620,Hillcrest,2025-11-11,20–40 million
+DEM-00621,Pine Residency,2025-03-13,10–20 million
+DEM-00622,Maple Heights,2025-10-17,20–40 million
+DEM-00623,Hillcrest,2025-09-05,70 million+
+DEM-00624,Rivergate,2025-09-07,5–10 million
+DEM-00625,Old Market,2025-04-30,Under 5 million
+DEM-00626,Maple Heights,2025-07-04,10–20 million
+DEM-00627,Hillcrest,2025-01-24,Under 5 million
+DEM-00628,Lakeview,2025-02-22,20–40 million
+DEM-00629,Sunrise Colony,2025-05-21,40–70 million
+DEM-00630,Old Market,2025-10-06,10–20 million
+DEM-00631,Cedar Park,2025-07-13,10–20 million
+DEM-00632,Lakeview,2025-02-09,10–20 million
+DEM-00633,Cedar Park,2025-04-25,10–20 million
+DEM-00634,Cedar Park,2025-06-26,10–20 million
+DEM-00635,Westbrook,2025-11-06,Under 5 million
+DEM-00636,Greenfield,2025-08-14,5–10 million
+DEM-00637,Rivergate,2025-11-26,5–10 million
+DEM-00638,Maple Heights,2025-03-22,10–20 million
+DEM-00639,Pine Residency,2025-03-02,20–40 million
+DEM-00640,Westbrook,2025-06-19,20–40 million
+DEM-00641,Westbrook,2025-09-03,10–20 million
+DEM-00642,Lakeview,2025-11-28,40–70 million
+DEM-00643,Rivergate,2025-01-23,5–10 million
+DEM-00644,Lakeview,2025-03-10,20–40 million
+DEM-00645,Rivergate,2025-10-21,5–10 million
+DEM-00646,Maple Heights,2025-04-03,10–20 million
+DEM-00647,Cedar Park,2025-10-16,20–40 million
+DEM-00648,Greenfield,2025-12-05,40–70 million
+DEM-00649,Hillcrest,2025-04-21,10–20 million
+DEM-00650,Hillcrest,2025-09-04,5–10 million
+DEM-00651,Greenfield,2025-11-04,5–10 million
+DEM-00652,Sunrise Colony,2025-04-04,20–40 million
+DEM-00653,Sunrise Colony,2025-03-27,20–40 million
+DEM-00654,Cedar Park,2025-08-21,10–20 million
+DEM-00655,Rivergate,2025-07-13,10–20 million
+DEM-00656,Rivergate,2025-04-14,10–20 million
+DEM-00657,Hillcrest,2025-12-17,10–20 million
+DEM-00658,Maple Heights,2025-02-19,5–10 million
+DEM-00659,Hillcrest,2025-11-04,Under 5 million
+DEM-00660,Pine Residency,2025-09-15,20–40 million
+DEM-00661,Rivergate,2025-12-04,5–10 million
+DEM-00662,Lakeview,2025-01-01,40–70 million
+DEM-00663,Pine Residency,2025-11-29,10–20 million
+DEM-00664,Westbrook,2025-01-23,20–40 million
+DEM-00665,Westbrook,2025-09-04,20–40 million
+DEM-00666,Cedar Park,2025-10-29,20–40 million
+DEM-00667,Hillcrest,2025-12-23,10–20 million
+DEM-00668,Westbrook,2025-05-11,10–20 million
+DEM-00669,Old Market,2025-02-12,5–10 million
+DEM-00670,Greenfield,2025-07-29,5–10 million
+DEM-00671,Rivergate,2025-01-04,10–20 million
+DEM-00672,Maple Heights,2025-01-04,10–20 million
+DEM-00673,Maple Heights,2025-06-11,10–20 million
+DEM-00674,Rivergate,2025-08-07,20–40 million
+DEM-00675,Old Market,2025-10-02,10–20 million
+DEM-00676,Cedar Park,2025-05-22,70 million+
+DEM-00677,Cedar Park,2025-04-15,10–20 million
+DEM-00678,Pine Residency,2025-09-05,5–10 million
+DEM-00679,Sunrise Colony,2025-09-05,5–10 million
+DEM-00680,Cedar Park,2025-06-26,20–40 million
+DEM-00681,Cedar Park,2025-03-12,40–70 million
+DEM-00682,Lakeview,2025-04-28,10–20 million
+DEM-00683,Pine Residency,2025-03-24,Under 5 million
+DEM-00684,Sunrise Colony,2025-06-23,20–40 million
+DEM-00685,Lakeview,2025-12-17,20–40 million
+DEM-00686,Maple Heights,2025-11-22,Under 5 million
+DEM-00687,Rivergate,2025-03-16,10–20 million
+DEM-00688,Lakeview,2025-02-15,Under 5 million
+DEM-00689,Old Market,2025-02-10,10–20 million
+DEM-00690,Pine Residency,2025-07-25,20–40 million
+DEM-00691,Sunrise Colony,2025-12-31,70 million+
+DEM-00692,Rivergate,2025-03-31,20–40 million
+DEM-00693,Westbrook,2025-04-14,40–70 million
+DEM-00694,Hillcrest,2025-09-23,5–10 million
+DEM-00695,Rivergate,2025-11-03,10–20 million
+DEM-00696,Pine Residency,2025-11-11,5–10 million
+DEM-00697,Rivergate,2025-05-03,20–40 million
+DEM-00698,Hillcrest,2025-02-14,70 million+
+DEM-00699,Pine Residency,2025-06-30,20–40 million
+DEM-00700,Cedar Park,2025-04-13,10–20 million
+DEM-00701,Pine Residency,2025-02-05,40–70 million
+DEM-00702,Sunrise Colony,2025-10-14,40–70 million
+DEM-00703,Cedar Park,2025-05-22,5–10 million
+DEM-00704,Hillcrest,2025-08-21,40–70 million
+DEM-00705,Sunrise Colony,2025-05-14,5–10 million
+DEM-00706,Sunrise Colony,2025-10-14,Under 5 million
+DEM-00707,Old Market,2025-03-01,20–40 million
+DEM-00708,Hillcrest,2025-10-03,40–70 million
+DEM-00709,Sunrise Colony,2025-12-22,10–20 million
+DEM-00710,Cedar Park,2025-09-05,20–40 million
+DEM-00711,Pine Residency,2025-08-23,20–40 million
+DEM-00712,Hillcrest,2025-01-15,10–20 million
+DEM-00713,Old Market,2025-07-15,20–40 million
+DEM-00714,Hillcrest,2025-12-13,20–40 million
+DEM-00715,Pine Residency,2025-07-31,70 million+
+DEM-00716,Sunrise Colony,2025-01-05,20–40 million
+DEM-00717,Old Market,2025-05-28,Under 5 million
+DEM-00718,Lakeview,2025-06-25,Under 5 million
+DEM-00719,Hillcrest,2025-09-01,5–10 million
+DEM-00720,Old Market,2025-10-21,5–10 million
+DEM-00721,Hillcrest,2025-12-16,70 million+
+DEM-00722,Maple Heights,2025-04-13,5–10 million
+DEM-00723,Old Market,2025-05-16,5–10 million
+DEM-00724,Maple Heights,2025-05-08,40–70 million
+DEM-00725,Cedar Park,2025-02-24,Under 5 million
+DEM-00726,Rivergate,2025-12-06,10–20 million
+DEM-00727,Rivergate,2025-10-05,70 million+
+DEM-00728,Greenfield,2025-07-10,20–40 million
+DEM-00729,Westbrook,2025-10-22,40–70 million
+DEM-00730,Westbrook,2025-09-19,5–10 million
+DEM-00731,Old Market,2025-10-23,5–10 million
+DEM-00732,Sunrise Colony,2025-08-05,10–20 million
+DEM-00733,Sunrise Colony,2025-09-15,10–20 million
+DEM-00734,Greenfield,2025-03-31,10–20 million
+DEM-00735,Maple Heights,2025-09-23,10–20 million
+DEM-00736,Lakeview,2025-01-07,20–40 million
+DEM-00737,Cedar Park,2025-02-21,5–10 million
+DEM-00738,Lakeview,2025-05-13,5–10 million
+DEM-00739,Old Market,2025-05-18,10–20 million
+DEM-00740,Lakeview,2025-07-07,5–10 million
+DEM-00741,Westbrook,2025-08-03,20–40 million
+DEM-00742,Cedar Park,2025-07-25,5–10 million
+DEM-00743,Maple Heights,2025-03-09,70 million+
+DEM-00744,Lakeview,2025-02-21,20–40 million
+DEM-00745,Greenfield,2025-10-12,10–20 million
+DEM-00746,Cedar Park,2025-03-16,20–40 million
+DEM-00747,Pine Residency,2025-08-31,20–40 million
+DEM-00748,Maple Heights,2025-09-13,5–10 million
+DEM-00749,Hillcrest,2025-11-19,10–20 million
+DEM-00750,Pine Residency,2025-09-07,5–10 million
+DEM-00751,Sunrise Colony,2025-10-18,Under 5 million
+DEM-00752,Rivergate,2025-03-25,Under 5 million
+DEM-00753,Greenfield,2025-09-01,40–70 million
+DEM-00754,Rivergate,2025-06-21,5–10 million
+DEM-00755,Cedar Park,2025-10-13,70 million+
+DEM-00756,Old Market,2025-01-11,10–20 million
+DEM-00757,Cedar Park,2025-12-14,70 million+
+DEM-00758,Maple Heights,2025-10-22,20–40 million
+DEM-00759,Sunrise Colony,2025-05-26,10–20 million
+DEM-00760,Lakeview,2025-09-07,20–40 million
+DEM-00761,Westbrook,2025-02-10,10–20 million
+DEM-00762,Old Market,2025-11-20,70 million+
+DEM-00763,Greenfield,2025-11-24,20–40 million
+DEM-00764,Cedar Park,2025-11-20,20–40 million
+DEM-00765,Cedar Park,2025-02-06,Under 5 million
+DEM-00766,Cedar Park,2025-06-10,5–10 million
+DEM-00767,Old Market,2025-05-17,10–20 million
+DEM-00768,Cedar Park,2025-08-16,20–40 million
+DEM-00769,Hillcrest,2025-10-28,10–20 million
+DEM-00770,Westbrook,2025-03-27,5–10 million
+DEM-00771,Rivergate,2025-05-01,20–40 million
+DEM-00772,Hillcrest,2025-12-25,20–40 million
+DEM-00773,Maple Heights,2025-07-23,Under 5 million
+DEM-00774,Rivergate,2025-08-31,10–20 million
+DEM-00775,Rivergate,2025-07-23,10–20 million
+DEM-00776,Hillcrest,2025-02-23,5–10 million
+DEM-00777,Maple Heights,2025-12-02,70 million+
+DEM-00778,Cedar Park,2025-04-28,5–10 million
+DEM-00779,Old Market,2025-11-17,5–10 million
+DEM-00780,Sunrise Colony,2025-03-29,Under 5 million
+DEM-00781,Lakeview,2025-06-16,40–70 million
+DEM-00782,Westbrook,2025-10-04,70 million+
+DEM-00783,Sunrise Colony,2025-03-11,70 million+
+DEM-00784,Pine Residency,2025-04-01,10–20 million
+DEM-00785,Westbrook,2025-11-22,40–70 million
+DEM-00786,Westbrook,2025-11-24,20–40 million
+DEM-00787,Cedar Park,2025-06-27,10–20 million
+DEM-00788,Old Market,2025-02-15,10–20 million
+DEM-00789,Cedar Park,2025-05-14,5–10 million
+DEM-00790,Rivergate,2025-09-25,40–70 million
+DEM-00791,Greenfield,2025-06-26,5–10 million
+DEM-00792,Sunrise Colony,2025-12-19,40–70 million
+DEM-00793,Hillcrest,2025-09-02,5–10 million
+DEM-00794,Pine Residency,2025-05-30,10–20 million
+DEM-00795,Pine Residency,2025-10-08,10–20 million
+DEM-00796,Westbrook,2025-10-15,10–20 million
+DEM-00797,Old Market,2025-11-27,10–20 million
+DEM-00798,Cedar Park,2025-05-15,Under 5 million
+DEM-00799,Lakeview,2025-09-22,20–40 million
+DEM-00800,Hillcrest,2025-12-22,20–40 million
+DEM-00801,Old Market,2025-09-30,20–40 million
+DEM-00802,Westbrook,2025-02-05,5–10 million
+DEM-00803,Old Market,2025-11-23,10–20 million
+DEM-00804,Westbrook,2025-12-25,20–40 million
+DEM-00805,Maple Heights,2025-01-10,5–10 million
+DEM-00806,Hillcrest,2025-01-12,5–10 million
+DEM-00807,Rivergate,2025-05-18,5–10 million
+DEM-00808,Westbrook,2025-01-05,5–10 million
+DEM-00809,Maple Heights,2025-09-10,5–10 million
+DEM-00810,Westbrook,2025-09-13,70 million+
+DEM-00811,Westbrook,2025-01-17,5–10 million
+DEM-00812,Greenfield,2025-03-16,Under 5 million
+DEM-00813,Pine Residency,2025-02-06,10–20 million
+DEM-00814,Maple Heights,2025-05-09,40–70 million
+DEM-00815,Greenfield,2025-03-04,70 million+
+DEM-00816,Pine Residency,2025-07-17,20–40 million
+DEM-00817,Westbrook,2025-01-18,5–10 million
+DEM-00818,Pine Residency,2025-02-18,10–20 million
+DEM-00819,Hillcrest,2025-08-31,10–20 million
+DEM-00820,Hillcrest,2025-06-15,5–10 million
+DEM-00821,Pine Residency,2025-10-09,10–20 million
+DEM-00822,Old Market,2025-11-23,5–10 million
+DEM-00823,Cedar Park,2025-01-27,40–70 million
+DEM-00824,Old Market,2025-02-27,5–10 million
+DEM-00825,Westbrook,2025-01-08,5–10 million
+DEM-00826,Old Market,2025-03-03,10–20 million
+DEM-00827,Old Market,2025-01-22,10–20 million
+DEM-00828,Lakeview,2025-12-19,10–20 million
+DEM-00829,Cedar Park,2025-02-15,5–10 million
+DEM-00830,Sunrise Colony,2025-12-18,20–40 million
+DEM-00831,Hillcrest,2025-11-17,Under 5 million
+DEM-00832,Cedar Park,2025-03-20,20–40 million
+DEM-00833,Pine Residency,2025-03-06,10–20 million
+DEM-00834,Cedar Park,2025-10-13,20–40 million
+DEM-00835,Pine Residency,2025-08-13,20–40 million
+DEM-00836,Rivergate,2025-07-13,10–20 million
+DEM-00837,Maple Heights,2025-01-21,10–20 million
+DEM-00838,Westbrook,2025-05-31,10–20 million
+DEM-00839,Westbrook,2025-10-18,5–10 million
+DEM-00840,Cedar Park,2025-08-28,5–10 million
+DEM-00841,Greenfield,2025-10-11,5–10 million
+DEM-00842,Sunrise Colony,2025-08-19,5–10 million
+DEM-00843,Old Market,2025-07-07,10–20 million
+DEM-00844,Pine Residency,2025-09-17,10–20 million
+DEM-00845,Maple Heights,2025-01-10,20–40 million
+DEM-00846,Cedar Park,2025-11-14,5–10 million
+DEM-00847,Pine Residency,2025-12-04,70 million+
+DEM-00848,Greenfield,2025-04-08,10–20 million
+DEM-00849,Westbrook,2025-10-10,5–10 million
+DEM-00850,Old Market,2025-07-29,20–40 million
+DEM-00851,Maple Heights,2025-09-25,20–40 million
+DEM-00852,Rivergate,2025-03-08,5–10 million
+DEM-00853,Rivergate,2025-02-24,10–20 million
+DEM-00854,Rivergate,2025-10-20,20–40 million
+DEM-00855,Cedar Park,2025-09-08,10–20 million
+DEM-00856,Pine Residency,2025-05-12,Under 5 million
+DEM-00857,Old Market,2025-02-06,Under 5 million
+DEM-00858,Hillcrest,2025-12-02,10–20 million
+DEM-00859,Greenfield,2025-02-10,10–20 million
+DEM-00860,Lakeview,2025-07-04,10–20 million
+DEM-00861,Hillcrest,2025-08-01,40–70 million
+DEM-00862,Pine Residency,2025-01-30,40–70 million
+DEM-00863,Old Market,2025-01-21,20–40 million
+DEM-00864,Greenfield,2025-02-09,70 million+
+DEM-00865,Hillcrest,2025-02-19,Under 5 million
+DEM-00866,Old Market,2025-07-17,5–10 million
+DEM-00867,Sunrise Colony,2025-05-08,10–20 million
+DEM-00868,Hillcrest,2025-10-13,20–40 million
+DEM-00869,Westbrook,2025-02-24,20–40 million
+DEM-00870,Sunrise Colony,2025-12-12,10–20 million
+DEM-00871,Lakeview,2025-02-23,5–10 million
+DEM-00872,Maple Heights,2025-07-25,10–20 million
+DEM-00873,Lakeview,2025-10-01,70 million+
+DEM-00874,Westbrook,2025-06-30,40–70 million
+DEM-00875,Sunrise Colony,2025-06-16,40–70 million
+DEM-00876,Westbrook,2025-11-21,10–20 million
+DEM-00877,Pine Residency,2025-11-08,5–10 million
+DEM-00878,Sunrise Colony,2025-07-12,20–40 million
+DEM-00879,Hillcrest,2025-05-11,10–20 million
+DEM-00880,Westbrook,2025-07-23,Under 5 million
+DEM-00881,Rivergate,2025-05-26,10–20 million
+DEM-00882,Sunrise Colony,2025-06-04,Under 5 million
+DEM-00883,Hillcrest,2025-04-20,40–70 million
+DEM-00884,Rivergate,2025-12-20,40–70 million
+DEM-00885,Hillcrest,2025-09-19,10–20 million
+DEM-00886,Hillcrest,2025-03-21,Under 5 million
+DEM-00887,Westbrook,2025-03-21,5–10 million
+DEM-00888,Cedar Park,2025-10-26,5–10 million
+DEM-00889,Old Market,2025-06-03,Under 5 million
+DEM-00890,Cedar Park,2025-04-22,20–40 million
+DEM-00891,Pine Residency,2025-09-05,5–10 million
+DEM-00892,Greenfield,2025-12-20,20–40 million
+DEM-00893,Greenfield,2025-02-18,10–20 million
+DEM-00894,Old Market,2025-10-23,10–20 million
+DEM-00895,Pine Residency,2025-06-21,10–20 million
+DEM-00896,Greenfield,2025-08-02,70 million+
+DEM-00897,Maple Heights,2025-04-27,20–40 million
+DEM-00898,Greenfield,2025-01-06,20–40 million
+DEM-00899,Lakeview,2025-01-28,5–10 million
+DEM-00900,Rivergate,2025-10-04,10–20 million
+DEM-00901,Cedar Park,2025-12-24,5–10 million
+DEM-00902,Rivergate,2025-07-21,70 million+
+DEM-00903,Pine Residency,2025-10-22,10–20 million
+DEM-00904,Old Market,2025-05-29,20–40 million
+DEM-00905,Maple Heights,2025-06-22,Under 5 million
+DEM-00906,Sunrise Colony,2025-01-26,10–20 million
+DEM-00907,Old Market,2025-07-24,10–20 million
+DEM-00908,Pine Residency,2025-03-08,20–40 million
+DEM-00909,Westbrook,2025-04-12,10–20 million
+DEM-00910,Lakeview,2025-04-11,10–20 million
+DEM-00911,Hillcrest,2025-09-26,5–10 million
+DEM-00912,Rivergate,2025-08-09,5–10 million
+DEM-00913,Hillcrest,2025-02-15,Under 5 million
+DEM-00914,Westbrook,2025-07-07,10–20 million
+DEM-00915,Cedar Park,2025-11-01,20–40 million
+DEM-00916,Pine Residency,2025-03-28,70 million+
+DEM-00917,Lakeview,2025-08-15,20–40 million
+DEM-00918,Westbrook,2025-04-30,5–10 million
+DEM-00919,Cedar Park,2025-02-13,Under 5 million
+DEM-00920,Rivergate,2025-11-14,40–70 million
+DEM-00921,Greenfield,2025-05-28,Under 5 million
+DEM-00922,Lakeview,2025-02-26,5–10 million
+DEM-00923,Westbrook,2025-06-19,5–10 million
+DEM-00924,Sunrise Colony,2025-04-15,10–20 million
+DEM-00925,Pine Residency,2025-10-08,10–20 million
+DEM-00926,Pine Residency,2025-03-14,20–40 million
+DEM-00927,Lakeview,2025-07-12,10–20 million
+DEM-00928,Lakeview,2025-01-23,5–10 million
+DEM-00929,Rivergate,2025-04-13,20–40 million
+DEM-00930,Lakeview,2025-01-28,10–20 million
+DEM-00931,Hillcrest,2025-02-04,10–20 million
+DEM-00932,Old Market,2025-12-04,10–20 million
+DEM-00933,Rivergate,2025-05-30,40–70 million
+DEM-00934,Lakeview,2025-04-29,70 million+
+DEM-00935,Sunrise Colony,2025-12-30,Under 5 million
+DEM-00936,Cedar Park,2025-11-02,10–20 million
+DEM-00937,Maple Heights,2025-09-14,70 million+
+DEM-00938,Sunrise Colony,2025-12-31,Under 5 million
+DEM-00939,Old Market,2025-09-29,5–10 million
+DEM-00940,Westbrook,2025-03-22,Under 5 million
+DEM-00941,Lakeview,2025-07-01,20–40 million
+DEM-00942,Old Market,2025-09-14,5–10 million
+DEM-00943,Rivergate,2025-05-12,40–70 million
+DEM-00944,Greenfield,2025-01-16,70 million+
+DEM-00945,Hillcrest,2025-04-26,5–10 million
+DEM-00946,Hillcrest,2025-12-03,5–10 million
+DEM-00947,Pine Residency,2025-09-24,70 million+
+DEM-00948,Lakeview,2025-11-17,20–40 million
+DEM-00949,Westbrook,2025-10-21,5–10 million
+DEM-00950,Hillcrest,2025-11-06,5–10 million
+DEM-00951,Sunrise Colony,2025-04-16,20–40 million
+DEM-00952,Sunrise Colony,2025-12-17,20–40 million
+DEM-00953,Greenfield,2025-06-08,20–40 million
+DEM-00954,Hillcrest,2025-03-11,10–20 million
+DEM-00955,Hillcrest,2025-03-16,20–40 million
+DEM-00956,Sunrise Colony,2025-03-22,5–10 million
+DEM-00957,Sunrise Colony,2025-03-02,5–10 million
+DEM-00958,Greenfield,2025-03-16,20–40 million
+DEM-00959,Pine Residency,2025-07-31,70 million+
+DEM-00960,Old Market,2025-11-23,70 million+
+DEM-00961,Old Market,2025-04-07,Under 5 million
+DEM-00962,Maple Heights,2025-11-10,20–40 million
+DEM-00963,Lakeview,2025-11-10,5–10 million
+DEM-00964,Old Market,2025-12-18,Under 5 million
+DEM-00965,Rivergate,2025-09-02,5–10 million
+DEM-00966,Greenfield,2025-08-29,20–40 million
+DEM-00967,Cedar Park,2025-07-18,10–20 million
+DEM-00968,Maple Heights,2025-04-09,5–10 million
+DEM-00969,Westbrook,2025-01-08,40–70 million
+DEM-00970,Hillcrest,2025-04-24,20–40 million
+DEM-00971,Hillcrest,2025-04-15,Under 5 million
+DEM-00972,Hillcrest,2025-08-13,40–70 million
+DEM-00973,Westbrook,2025-06-16,40–70 million
+DEM-00974,Greenfield,2025-08-07,10–20 million
+DEM-00975,Rivergate,2025-07-14,20–40 million
+DEM-00976,Cedar Park,2025-10-20,10–20 million
+DEM-00977,Sunrise Colony,2025-12-27,20–40 million
+DEM-00978,Sunrise Colony,2025-08-20,10–20 million
+DEM-00979,Greenfield,2025-05-06,10–20 million
+DEM-00980,Cedar Park,2025-01-21,10–20 million
+DEM-00981,Sunrise Colony,2025-11-19,70 million+
+DEM-00982,Maple Heights,2025-08-14,10–20 million
+DEM-00983,Old Market,2025-05-27,10–20 million
+DEM-00984,Westbrook,2025-11-10,40–70 million
+DEM-00985,Lakeview,2025-03-14,10–20 million
+DEM-00986,Lakeview,2025-02-16,20–40 million
+DEM-00987,Maple Heights,2025-10-27,70 million+
+DEM-00988,Lakeview,2025-03-11,10–20 million
+DEM-00989,Cedar Park,2025-01-13,5–10 million
+DEM-00990,Lakeview,2025-12-31,40–70 million
+DEM-00991,Greenfield,2025-02-16,5–10 million
+DEM-00992,Lakeview,2025-12-31,20–40 million
+DEM-00993,Pine Residency,2025-03-05,Under 5 million
+DEM-00994,Pine Residency,2025-11-21,10–20 million
+DEM-00995,Sunrise Colony,2025-07-16,20–40 million
+DEM-00996,Hillcrest,2025-11-10,70 million+
+DEM-00997,Cedar Park,2025-07-14,Under 5 million
+DEM-00998,Maple Heights,2025-06-21,10–20 million
+DEM-00999,Lakeview,2025-03-18,5–10 million
+DEM-01000,Maple Heights,2025-12-31,Under 5 million
+DEM-01001,Cedar Park,2025-08-17,5–10 million
+DEM-01002,Maple Heights,2025-03-09,70 million+
+DEM-01003,Rivergate,2025-05-10,Under 5 million
+DEM-01004,Westbrook,2025-09-13,10–20 million
+DEM-01005,Rivergate,2025-09-10,5–10 million
+DEM-01006,Lakeview,2025-09-01,10–20 million
+DEM-01007,Westbrook,2025-11-04,10–20 million
+DEM-01008,Old Market,2025-10-08,5–10 million
+DEM-01009,Lakeview,2025-04-17,Under 5 million
+DEM-01010,Maple Heights,2025-12-01,10–20 million
+DEM-01011,Maple Heights,2025-01-17,20–40 million
+DEM-01012,Greenfield,2025-06-02,5–10 million
+DEM-01013,Rivergate,2025-02-25,10–20 million
+DEM-01014,Maple Heights,2025-12-11,5–10 million
+DEM-01015,Lakeview,2025-12-25,10–20 million
+DEM-01016,Pine Residency,2025-04-01,70 million+
+DEM-01017,Pine Residency,2025-07-04,70 million+
+DEM-01018,Rivergate,2025-06-03,5–10 million
+DEM-01019,Hillcrest,2025-02-04,20–40 million
+DEM-01020,Greenfield,2025-02-03,5–10 million
+DEM-01021,Maple Heights,2025-12-22,40–70 million
+DEM-01022,Cedar Park,2025-07-31,10–20 million
+DEM-01023,Lakeview,2025-11-10,Under 5 million
+DEM-01024,Sunrise Colony,2025-11-19,10–20 million
+DEM-01025,Rivergate,2025-12-19,10–20 million
+DEM-01026,Pine Residency,2025-12-28,5–10 million
+DEM-01027,Lakeview,2025-06-12,5–10 million
+DEM-01028,Sunrise Colony,2025-11-16,10–20 million
+DEM-01029,Maple Heights,2025-10-16,10–20 million
+DEM-01030,Pine Residency,2025-09-12,10–20 million
+DEM-01031,Maple Heights,2025-11-09,5–10 million
+DEM-01032,Old Market,2025-04-10,Under 5 million
+DEM-01033,Rivergate,2025-11-17,20–40 million
+DEM-01034,Pine Residency,2025-04-17,20–40 million
+DEM-01035,Hillcrest,2025-07-31,Under 5 million
+DEM-01036,Cedar Park,2025-11-23,5–10 million
+DEM-01037,Lakeview,2025-12-20,5–10 million
+DEM-01038,Pine Residency,2025-06-07,5–10 million
+DEM-01039,Sunrise Colony,2025-01-04,Under 5 million
+DEM-01040,Cedar Park,2025-07-22,20–40 million
+DEM-01041,Lakeview,2025-01-15,40–70 million
+DEM-01042,Maple Heights,2025-06-23,40–70 million
+DEM-01043,Westbrook,2025-08-31,20–40 million
+DEM-01044,Lakeview,2025-09-04,5–10 million
+DEM-01045,Westbrook,2025-10-02,40–70 million
+DEM-01046,Westbrook,2025-07-31,40–70 million
+DEM-01047,Rivergate,2025-09-24,5–10 million
+DEM-01048,Pine Residency,2025-06-11,10–20 million
+DEM-01049,Rivergate,2025-10-23,20–40 million
+DEM-01050,Pine Residency,2025-07-01,Under 5 million
+DEM-01051,Maple Heights,2025-01-16,5–10 million
+DEM-01052,Cedar Park,2025-10-01,40–70 million
+DEM-01053,Sunrise Colony,2025-07-19,5–10 million
+DEM-01054,Maple Heights,2025-06-07,20–40 million
+DEM-01055,Cedar Park,2025-01-17,5–10 million
+DEM-01056,Rivergate,2025-05-02,10–20 million
+DEM-01057,Greenfield,2025-06-04,5–10 million
+DEM-01058,Old Market,2025-02-27,10–20 million
+DEM-01059,Rivergate,2025-04-14,40–70 million
+DEM-01060,Westbrook,2025-01-13,20–40 million
+DEM-01061,Hillcrest,2025-03-20,5–10 million
+DEM-01062,Hillcrest,2025-09-26,5–10 million
+DEM-01063,Cedar Park,2025-02-20,40–70 million
+DEM-01064,Hillcrest,2025-12-13,70 million+
+DEM-01065,Maple Heights,2025-01-19,10–20 million
+DEM-01066,Pine Residency,2025-09-25,Under 5 million
+DEM-01067,Cedar Park,2025-01-23,20–40 million
+DEM-01068,Lakeview,2025-02-14,5–10 million
+DEM-01069,Greenfield,2025-02-22,10–20 million
+DEM-01070,Lakeview,2025-06-09,Under 5 million
+DEM-01071,Pine Residency,2025-11-24,40–70 million
+DEM-01072,Cedar Park,2025-04-09,5–10 million
+DEM-01073,Sunrise Colony,2025-08-14,20–40 million
+DEM-01074,Old Market,2025-03-22,5–10 million
+DEM-01075,Rivergate,2025-11-15,10–20 million
+DEM-01076,Rivergate,2025-10-05,10–20 million
+DEM-01077,Cedar Park,2025-03-14,70 million+
+DEM-01078,Greenfield,2025-10-21,5–10 million
+DEM-01079,Rivergate,2025-11-10,40–70 million
+DEM-01080,Sunrise Colony,2025-01-26,5–10 million
+DEM-01081,Westbrook,2025-12-12,Under 5 million
+DEM-01082,Cedar Park,2025-02-14,10–20 million
+DEM-01083,Maple Heights,2025-11-02,40–70 million
+DEM-01084,Lakeview,2025-12-20,20–40 million
+DEM-01085,Lakeview,2025-06-09,5–10 million
+DEM-01086,Maple Heights,2025-12-10,20–40 million
+DEM-01087,Rivergate,2025-08-27,10–20 million
+DEM-01088,Rivergate,2025-12-24,10–20 million
+DEM-01089,Westbrook,2025-12-17,20–40 million
+DEM-01090,Pine Residency,2025-08-29,5–10 million
+DEM-01091,Old Market,2025-11-12,5–10 million
+DEM-01092,Cedar Park,2025-04-04,20–40 million
+DEM-01093,Lakeview,2025-06-16,10–20 million
+DEM-01094,Rivergate,2025-09-01,Under 5 million
+DEM-01095,Westbrook,2025-03-29,5–10 million
+DEM-01096,Cedar Park,2025-10-22,5–10 million
+DEM-01097,Rivergate,2025-02-24,5–10 million
+DEM-01098,Lakeview,2025-06-04,10–20 million
+DEM-01099,Cedar Park,2025-07-31,5–10 million
+DEM-01100,Old Market,2025-03-23,70 million+
+DEM-01101,Cedar Park,2025-06-24,5–10 million
+DEM-01102,Lakeview,2025-08-09,20–40 million
+DEM-01103,Westbrook,2025-06-25,10–20 million
+DEM-01104,Old Market,2025-12-06,20–40 million
+DEM-01105,Pine Residency,2025-12-31,10–20 million
+DEM-01106,Westbrook,2025-10-31,10–20 million
+DEM-01107,Cedar Park,2025-02-19,40–70 million
+DEM-01108,Maple Heights,2025-07-27,Under 5 million
+DEM-01109,Rivergate,2025-11-02,20–40 million
+DEM-01110,Cedar Park,2025-09-11,20–40 million
+DEM-01111,Rivergate,2025-04-22,40–70 million
+DEM-01112,Greenfield,2025-11-22,20–40 million
+DEM-01113,Pine Residency,2025-12-05,5–10 million
+DEM-01114,Sunrise Colony,2025-07-19,20–40 million
+DEM-01115,Westbrook,2025-04-16,20–40 million
+DEM-01116,Cedar Park,2025-10-19,20–40 million
+DEM-01117,Lakeview,2025-08-11,20–40 million
+DEM-01118,Hillcrest,2025-02-15,10–20 million
+DEM-01119,Lakeview,2025-09-19,10–20 million
+DEM-01120,Maple Heights,2025-05-31,Under 5 million
+DEM-01121,Hillcrest,2025-01-28,Under 5 million
+DEM-01122,Sunrise Colony,2025-07-03,Under 5 million
+DEM-01123,Old Market,2025-01-16,5–10 million
+DEM-01124,Pine Residency,2025-07-21,20–40 million
+DEM-01125,Pine Residency,2025-07-27,10–20 million
+DEM-01126,Sunrise Colony,2025-12-06,5–10 million
+DEM-01127,Maple Heights,2025-10-12,10–20 million
+DEM-01128,Hillcrest,2025-08-02,5–10 million
+DEM-01129,Hillcrest,2025-12-10,5–10 million
+DEM-01130,Rivergate,2025-11-28,Under 5 million
+DEM-01131,Pine Residency,2025-09-07,20–40 million
+DEM-01132,Hillcrest,2025-03-11,Under 5 million
+DEM-01133,Lakeview,2025-08-01,40–70 million
+DEM-01134,Hillcrest,2025-12-23,10–20 million
+DEM-01135,Westbrook,2025-04-03,10–20 million
+DEM-01136,Westbrook,2025-08-19,10–20 million
+DEM-01137,Old Market,2025-08-06,10–20 million
+DEM-01138,Sunrise Colony,2025-05-02,20–40 million
+DEM-01139,Old Market,2025-10-07,10–20 million
+DEM-01140,Rivergate,2025-01-20,10–20 million
+DEM-01141,Pine Residency,2025-02-27,10–20 million
+DEM-01142,Hillcrest,2025-02-10,5–10 million
+DEM-01143,Pine Residency,2025-05-24,10–20 million
+DEM-01144,Rivergate,2025-11-09,Under 5 million
+DEM-01145,Westbrook,2025-12-06,70 million+
+DEM-01146,Rivergate,2025-11-21,10–20 million
+DEM-01147,Sunrise Colony,2025-11-10,Under 5 million
+DEM-01148,Cedar Park,2025-01-06,10–20 million
+DEM-01149,Sunrise Colony,2025-08-29,10–20 million
+DEM-01150,Cedar Park,2025-06-30,70 million+
+DEM-01151,Pine Residency,2025-05-29,5–10 million
+DEM-01152,Lakeview,2025-11-02,20–40 million
+DEM-01153,Pine Residency,2025-10-16,5–10 million
+DEM-01154,Lakeview,2025-10-24,5–10 million
+DEM-01155,Rivergate,2025-05-30,20–40 million
+DEM-01156,Lakeview,2025-05-27,10–20 million
+DEM-01157,Maple Heights,2025-02-09,40–70 million
+DEM-01158,Old Market,2025-03-09,20–40 million
+DEM-01159,Old Market,2025-05-12,Under 5 million
+DEM-01160,Maple Heights,2025-03-31,40–70 million
+DEM-01161,Pine Residency,2025-12-04,10–20 million
+DEM-01162,Greenfield,2025-05-14,20–40 million
+DEM-01163,Old Market,2025-04-03,20–40 million
+DEM-01164,Greenfield,2025-06-25,70 million+
+DEM-01165,Hillcrest,2025-11-01,70 million+
+DEM-01166,Maple Heights,2025-09-11,20–40 million
+DEM-01167,Westbrook,2025-07-16,5–10 million
+DEM-01168,Westbrook,2025-11-23,5–10 million
+DEM-01169,Sunrise Colony,2025-06-26,Under 5 million
+DEM-01170,Old Market,2025-03-01,Under 5 million
+DEM-01171,Westbrook,2025-09-01,5–10 million
+DEM-01172,Pine Residency,2025-09-30,5–10 million
+DEM-01173,Lakeview,2025-07-19,10–20 million
+DEM-01174,Maple Heights,2025-08-11,Under 5 million
+DEM-01175,Hillcrest,2025-08-18,10–20 million
+DEM-01176,Cedar Park,2025-09-29,20–40 million
+DEM-01177,Rivergate,2025-09-30,20–40 million
+DEM-01178,Hillcrest,2025-08-10,20–40 million
+DEM-01179,Lakeview,2025-05-20,5–10 million
+DEM-01180,Old Market,2025-02-20,5–10 million
+DEM-01181,Lakeview,2025-08-25,20–40 million
+DEM-01182,Pine Residency,2025-12-11,10–20 million
+DEM-01183,Maple Heights,2025-06-22,20–40 million
+DEM-01184,Hillcrest,2025-06-10,10–20 million
+DEM-01185,Lakeview,2025-02-04,Under 5 million
+DEM-01186,Rivergate,2025-02-23,20–40 million
+DEM-01187,Cedar Park,2025-05-26,5–10 million
+DEM-01188,Rivergate,2025-11-14,Under 5 million
+DEM-01189,Hillcrest,2025-12-03,40–70 million
+DEM-01190,Old Market,2025-11-03,20–40 million
+DEM-01191,Pine Residency,2025-03-03,Under 5 million
+DEM-01192,Lakeview,2025-07-12,20–40 million
+DEM-01193,Hillcrest,2025-10-17,20–40 million
+DEM-01194,Maple Heights,2025-02-26,20–40 million
+DEM-01195,Old Market,2025-08-28,20–40 million
+DEM-01196,Rivergate,2025-08-21,40–70 million
+DEM-01197,Old Market,2025-08-07,20–40 million
+DEM-01198,Lakeview,2025-06-15,5–10 million
+DEM-01199,Pine Residency,2025-05-22,20–40 million
+DEM-01200,Cedar Park,2025-06-20,70 million+
+DEM-01201,Old Market,2025-05-16,5–10 million
+DEM-01202,Rivergate,2025-04-13,20–40 million
+DEM-01203,Maple Heights,2025-09-09,Under 5 million
+DEM-01204,Sunrise Colony,2025-08-09,5–10 million
+DEM-01205,Lakeview,2025-08-15,20–40 million
+DEM-01206,Rivergate,2025-02-07,Under 5 million
+DEM-01207,Pine Residency,2025-08-17,Under 5 million
+DEM-01208,Westbrook,2025-12-01,20–40 million
+DEM-01209,Hillcrest,2025-12-07,10–20 million
+DEM-01210,Maple Heights,2025-06-18,40–70 million
+DEM-01211,Sunrise Colony,2025-09-21,20–40 million
+DEM-01212,Pine Residency,2025-09-02,10–20 million
+DEM-01213,Greenfield,2025-02-05,10–20 million
+DEM-01214,Rivergate,2025-12-19,40–70 million
+DEM-01215,Westbrook,2025-10-18,10–20 million
+DEM-01216,Hillcrest,2025-06-20,20–40 million
+DEM-01217,Cedar Park,2025-11-20,70 million+
+DEM-01218,Lakeview,2025-07-07,10–20 million
+DEM-01219,Hillcrest,2025-02-11,40–70 million
+DEM-01220,Pine Residency,2025-05-29,20–40 million
+DEM-01221,Maple Heights,2025-01-21,70 million+
+DEM-01222,Lakeview,2025-06-03,20–40 million
+DEM-01223,Hillcrest,2025-11-19,20–40 million
+DEM-01224,Westbrook,2025-11-20,10–20 million
+DEM-01225,Maple Heights,2025-01-19,5–10 million
+DEM-01226,Pine Residency,2025-10-31,5–10 million
+DEM-01227,Cedar Park,2025-10-04,20–40 million
+DEM-01228,Sunrise Colony,2025-08-19,70 million+
+DEM-01229,Rivergate,2025-06-23,Under 5 million
+DEM-01230,Pine Residency,2025-01-22,10–20 million
+DEM-01231,Maple Heights,2025-12-01,20–40 million
+DEM-01232,Westbrook,2025-12-14,40–70 million
+DEM-01233,Sunrise Colony,2025-10-24,5–10 million
+DEM-01234,Rivergate,2025-03-14,10–20 million
+DEM-01235,Rivergate,2025-11-13,Under 5 million
+DEM-01236,Pine Residency,2025-03-08,Under 5 million
+DEM-01237,Lakeview,2025-06-07,40–70 million
+DEM-01238,Rivergate,2025-11-09,5–10 million
+DEM-01239,Lakeview,2025-02-24,Under 5 million
+DEM-01240,Lakeview,2025-11-12,5–10 million
+DEM-01241,Greenfield,2025-08-07,5–10 million
+DEM-01242,Greenfield,2025-12-14,10–20 million
+DEM-01243,Maple Heights,2025-12-17,10–20 million
+DEM-01244,Maple Heights,2025-04-20,20–40 million
+DEM-01245,Lakeview,2025-06-21,Under 5 million
+DEM-01246,Old Market,2025-08-01,5–10 million
+DEM-01247,Cedar Park,2025-03-26,10–20 million
+DEM-01248,Hillcrest,2025-01-21,5–10 million
+DEM-01249,Pine Residency,2025-11-20,20–40 million
+DEM-01250,Pine Residency,2025-01-09,40–70 million
+DEM-01251,Rivergate,2025-01-04,5–10 million
+DEM-01252,Rivergate,2025-11-30,10–20 million
+DEM-01253,Old Market,2025-12-22,20–40 million
+DEM-01254,Pine Residency,2025-12-21,5–10 million
+DEM-01255,Maple Heights,2025-05-19,10–20 million
+DEM-01256,Westbrook,2025-03-31,20–40 million
+DEM-01257,Rivergate,2025-04-03,20–40 million
+DEM-01258,Lakeview,2025-02-15,20–40 million
+DEM-01259,Pine Residency,2025-06-28,10–20 million
+DEM-01260,Sunrise Colony,2025-04-09,Under 5 million
+DEM-01261,Sunrise Colony,2025-02-18,20–40 million
+DEM-01262,Greenfield,2025-10-04,10–20 million
+DEM-01263,Westbrook,2025-11-17,20–40 million
+DEM-01264,Old Market,2025-04-10,Under 5 million
+DEM-01265,Maple Heights,2025-08-31,10–20 million
+DEM-01266,Maple Heights,2025-01-23,Under 5 million
+DEM-01267,Cedar Park,2025-04-18,10–20 million
+DEM-01268,Cedar Park,2025-08-21,Under 5 million
+DEM-01269,Pine Residency,2025-10-03,5–10 million
+DEM-01270,Pine Residency,2025-09-06,10–20 million
+DEM-01271,Rivergate,2025-05-01,20–40 million
+DEM-01272,Lakeview,2025-06-16,10–20 million
+DEM-01273,Pine Residency,2025-06-16,5–10 million
+DEM-01274,Maple Heights,2025-04-27,Under 5 million
+DEM-01275,Pine Residency,2025-04-13,10–20 million
+DEM-01276,Old Market,2025-08-30,10–20 million
+DEM-01277,Rivergate,2025-08-12,5–10 million
+DEM-01278,Hillcrest,2025-08-21,5–10 million
+DEM-01279,Cedar Park,2025-08-23,20–40 million
+DEM-01280,Lakeview,2025-05-19,5–10 million
+DEM-01281,Maple Heights,2025-12-21,10–20 million
+DEM-01282,Old Market,2025-02-26,40–70 million
+DEM-01283,Westbrook,2025-03-29,20–40 million
+DEM-01284,Old Market,2025-06-01,10–20 million
+DEM-01285,Pine Residency,2025-11-23,70 million+
+DEM-01286,Hillcrest,2025-10-23,70 million+
+DEM-01287,Greenfield,2025-02-14,10–20 million
+DEM-01288,Sunrise Colony,2025-04-21,10–20 million
+DEM-01289,Greenfield,2025-05-23,Under 5 million
+DEM-01290,Westbrook,2025-05-07,5–10 million
+DEM-01291,Westbrook,2025-04-24,40–70 million
+DEM-01292,Lakeview,2025-03-18,40–70 million
+DEM-01293,Hillcrest,2025-08-02,70 million+
+DEM-01294,Rivergate,2025-08-29,20–40 million
+DEM-01295,Sunrise Colony,2025-08-06,10–20 million
+DEM-01296,Westbrook,2025-12-23,40–70 million
+DEM-01297,Westbrook,2025-05-04,Under 5 million
+DEM-01298,Pine Residency,2025-12-21,20–40 million
+DEM-01299,Hillcrest,2025-03-09,10–20 million
+DEM-01300,Old Market,2025-02-16,Under 5 million
+DEM-01301,Lakeview,2025-03-24,20–40 million
+DEM-01302,Greenfield,2025-10-26,Under 5 million
+DEM-01303,Westbrook,2025-03-12,40–70 million
+DEM-01304,Cedar Park,2025-07-09,20–40 million
+DEM-01305,Pine Residency,2025-01-01,40–70 million
+DEM-01306,Rivergate,2025-12-20,5–10 million
+DEM-01307,Rivergate,2025-08-07,20–40 million
+DEM-01308,Pine Residency,2025-11-10,10–20 million
+DEM-01309,Pine Residency,2025-12-17,Under 5 million
+DEM-01310,Greenfield,2025-01-29,10–20 million
+DEM-01311,Hillcrest,2025-07-06,40–70 million
+DEM-01312,Maple Heights,2025-07-07,10–20 million
+DEM-01313,Rivergate,2025-07-07,5–10 million
+DEM-01314,Sunrise Colony,2025-02-04,10–20 million
+DEM-01315,Pine Residency,2025-03-12,70 million+
+DEM-01316,Old Market,2025-02-28,20–40 million
+DEM-01317,Pine Residency,2025-10-25,40–70 million
+DEM-01318,Pine Residency,2025-04-26,5–10 million
+DEM-01319,Hillcrest,2025-09-15,20–40 million
+DEM-01320,Old Market,2025-02-02,10–20 million
+DEM-01321,Westbrook,2025-09-14,10–20 million
+DEM-01322,Maple Heights,2025-12-30,10–20 million
+DEM-01323,Greenfield,2025-05-30,10–20 million
+DEM-01324,Cedar Park,2025-12-11,70 million+
+DEM-01325,Greenfield,2025-02-03,5–10 million
+DEM-01326,Greenfield,2025-02-14,Under 5 million
+DEM-01327,Hillcrest,2025-05-28,70 million+
+DEM-01328,Rivergate,2025-03-26,5–10 million
+DEM-01329,Pine Residency,2025-09-12,5–10 million
+DEM-01330,Maple Heights,2025-11-18,Under 5 million
+DEM-01331,Westbrook,2025-12-16,10–20 million
+DEM-01332,Maple Heights,2025-06-27,10–20 million
+DEM-01333,Pine Residency,2025-01-11,5–10 million
+DEM-01334,Rivergate,2025-04-29,40–70 million
+DEM-01335,Sunrise Colony,2025-06-21,10–20 million
+DEM-01336,Cedar Park,2025-11-27,20–40 million
+DEM-01337,Westbrook,2025-12-07,20–40 million
+DEM-01338,Greenfield,2025-08-16,10–20 million
+DEM-01339,Sunrise Colony,2025-06-06,5–10 million
+DEM-01340,Old Market,2025-09-05,10–20 million
+DEM-01341,Old Market,2025-01-25,5–10 million
+DEM-01342,Old Market,2025-03-27,20–40 million
+DEM-01343,Maple Heights,2025-10-02,5–10 million
+DEM-01344,Hillcrest,2025-12-29,20–40 million
+DEM-01345,Lakeview,2025-03-20,5–10 million
+DEM-01346,Maple Heights,2025-06-12,10–20 million
+DEM-01347,Westbrook,2025-07-09,5–10 million
+DEM-01348,Sunrise Colony,2025-01-18,20–40 million
+DEM-01349,Hillcrest,2025-03-17,10–20 million
+DEM-01350,Sunrise Colony,2025-03-25,10–20 million
+DEM-01351,Maple Heights,2025-01-13,10–20 million
+DEM-01352,Sunrise Colony,2025-03-16,70 million+
+DEM-01353,Hillcrest,2025-03-21,Under 5 million
+DEM-01354,Pine Residency,2025-09-17,5–10 million
+DEM-01355,Pine Residency,2025-08-31,40–70 million
+DEM-01356,Hillcrest,2025-10-21,20–40 million
+DEM-01357,Pine Residency,2025-08-15,5–10 million
+DEM-01358,Maple Heights,2025-09-03,40–70 million
+DEM-01359,Maple Heights,2025-10-10,Under 5 million
+DEM-01360,Rivergate,2025-11-13,40–70 million
+DEM-01361,Westbrook,2025-02-17,5–10 million
+DEM-01362,Lakeview,2025-04-10,10–20 million
+DEM-01363,Old Market,2025-05-23,5–10 million
+DEM-01364,Rivergate,2025-08-17,20–40 million
+DEM-01365,Hillcrest,2025-09-20,10–20 million
+DEM-01366,Westbrook,2025-11-05,10–20 million
+DEM-01367,Hillcrest,2025-12-08,10–20 million
+DEM-01368,Maple Heights,2025-08-07,10–20 million
+DEM-01369,Cedar Park,2025-05-26,10–20 million
+DEM-01370,Cedar Park,2025-08-17,40–70 million
+DEM-01371,Rivergate,2025-08-16,20–40 million
+DEM-01372,Westbrook,2025-08-15,5–10 million
+DEM-01373,Greenfield,2025-08-06,20–40 million
+DEM-01374,Westbrook,2025-10-28,10–20 million
+DEM-01375,Maple Heights,2025-06-05,10–20 million
+DEM-01376,Greenfield,2025-06-21,Under 5 million
+DEM-01377,Hillcrest,2025-07-12,Under 5 million
+DEM-01378,Westbrook,2025-05-20,10–20 million
+DEM-01379,Sunrise Colony,2025-12-30,10–20 million
+DEM-01380,Hillcrest,2025-04-13,5–10 million
+DEM-01381,Cedar Park,2025-10-11,10–20 million
+DEM-01382,Greenfield,2025-06-04,40–70 million
+DEM-01383,Old Market,2025-10-14,20–40 million
+DEM-01384,Old Market,2025-01-02,5–10 million
+DEM-01385,Old Market,2025-11-24,40–70 million
+DEM-01386,Westbrook,2025-12-01,20–40 million
+DEM-01387,Old Market,2025-04-02,10–20 million
+DEM-01388,Lakeview,2025-05-06,Under 5 million
+DEM-01389,Pine Residency,2025-09-10,70 million+
+DEM-01390,Rivergate,2025-07-05,10–20 million
+DEM-01391,Sunrise Colony,2025-05-13,20–40 million
+DEM-01392,Westbrook,2025-12-22,40–70 million
+DEM-01393,Cedar Park,2025-10-22,Under 5 million
+DEM-01394,Old Market,2025-10-25,Under 5 million
+DEM-01395,Cedar Park,2025-12-21,5–10 million
+DEM-01396,Maple Heights,2025-05-20,10–20 million
+DEM-01397,Lakeview,2025-07-02,Under 5 million
+DEM-01398,Old Market,2025-11-24,70 million+
+DEM-01399,Sunrise Colony,2025-11-18,5–10 million
+DEM-01400,Rivergate,2025-03-27,10–20 million
+DEM-01401,Greenfield,2025-12-17,20–40 million
+DEM-01402,Old Market,2025-12-24,20–40 million
+DEM-01403,Rivergate,2025-10-24,10–20 million
+DEM-01404,Maple Heights,2025-03-12,10–20 million
+DEM-01405,Cedar Park,2025-09-06,10–20 million
+DEM-01406,Hillcrest,2025-03-25,Under 5 million
+DEM-01407,Maple Heights,2025-04-24,40–70 million
+DEM-01408,Pine Residency,2025-10-14,20–40 million
+DEM-01409,Greenfield,2025-09-27,40–70 million
+DEM-01410,Pine Residency,2025-12-26,20–40 million
+DEM-01411,Maple Heights,2025-08-24,40–70 million
+DEM-01412,Maple Heights,2025-03-09,40–70 million
+DEM-01413,Westbrook,2025-06-09,20–40 million
+DEM-01414,Maple Heights,2025-08-15,40–70 million
+DEM-01415,Lakeview,2025-06-25,5–10 million
+DEM-01416,Old Market,2025-03-02,5–10 million
+DEM-01417,Greenfield,2025-03-14,20–40 million
+DEM-01418,Cedar Park,2025-04-18,5–10 million
+DEM-01419,Rivergate,2025-12-20,20–40 million
+DEM-01420,Maple Heights,2025-01-10,20–40 million
+DEM-01421,Pine Residency,2025-01-22,5–10 million
+DEM-01422,Rivergate,2025-12-04,10–20 million
+DEM-01423,Rivergate,2025-03-02,40–70 million
+DEM-01424,Rivergate,2025-06-04,20–40 million
+DEM-01425,Pine Residency,2025-03-05,40–70 million
+DEM-01426,Maple Heights,2025-04-13,5–10 million
+DEM-01427,Cedar Park,2025-02-16,5–10 million
+DEM-01428,Pine Residency,2025-05-23,70 million+
+DEM-01429,Cedar Park,2025-03-24,40–70 million
+DEM-01430,Pine Residency,2025-11-10,5–10 million
+DEM-01431,Sunrise Colony,2025-02-20,40–70 million
+DEM-01432,Pine Residency,2025-09-28,5–10 million
+DEM-01433,Maple Heights,2025-05-25,5–10 million
+DEM-01434,Pine Residency,2025-01-03,70 million+
+DEM-01435,Rivergate,2025-04-20,40–70 million
+DEM-01436,Greenfield,2025-09-01,10–20 million
+DEM-01437,Lakeview,2025-08-14,20–40 million
+DEM-01438,Rivergate,2025-07-01,70 million+
+DEM-01439,Westbrook,2025-09-21,5–10 million
+DEM-01440,Maple Heights,2025-06-10,5–10 million
+DEM-01441,Maple Heights,2025-03-11,10–20 million
+DEM-01442,Cedar Park,2025-05-28,10–20 million
+DEM-01443,Rivergate,2025-06-17,10–20 million
+DEM-01444,Cedar Park,2025-08-22,10–20 million
+DEM-01445,Cedar Park,2025-08-16,5–10 million
+DEM-01446,Westbrook,2025-08-08,5–10 million
+DEM-01447,Rivergate,2025-09-01,70 million+
+DEM-01448,Cedar Park,2025-01-07,70 million+
+DEM-01449,Westbrook,2025-02-23,10–20 million
+DEM-01450,Sunrise Colony,2025-12-13,Under 5 million
+DEM-01451,Maple Heights,2025-07-25,20–40 million
+DEM-01452,Hillcrest,2025-03-28,Under 5 million
+DEM-01453,Hillcrest,2025-06-23,5–10 million
+DEM-01454,Greenfield,2025-07-26,5–10 million
+DEM-01455,Greenfield,2025-09-13,5–10 million
+DEM-01456,Pine Residency,2025-10-25,10–20 million
+DEM-01457,Pine Residency,2025-11-26,70 million+
+DEM-01458,Cedar Park,2025-12-08,10–20 million
+DEM-01459,Cedar Park,2025-09-06,10–20 million
+DEM-01460,Maple Heights,2025-08-21,Under 5 million
+DEM-01461,Old Market,2025-09-12,5–10 million
+DEM-01462,Hillcrest,2025-01-16,Under 5 million
+DEM-01463,Rivergate,2025-02-04,10–20 million
+DEM-01464,Rivergate,2025-04-02,10–20 million
+DEM-01465,Lakeview,2025-03-20,5–10 million
+DEM-01466,Lakeview,2025-02-09,20–40 million
+DEM-01467,Sunrise Colony,2025-09-10,20–40 million
+DEM-01468,Maple Heights,2025-12-05,10–20 million
+DEM-01469,Sunrise Colony,2025-10-05,10–20 million
+DEM-01470,Greenfield,2025-10-07,Under 5 million
+DEM-01471,Pine Residency,2025-08-09,40–70 million
+DEM-01472,Maple Heights,2025-08-19,5–10 million
+DEM-01473,Cedar Park,2025-08-24,Under 5 million
+DEM-01474,Maple Heights,2025-12-04,40–70 million
+DEM-01475,Old Market,2025-12-28,5–10 million
+DEM-01476,Westbrook,2025-06-09,20–40 million
+DEM-01477,Westbrook,2025-02-26,10–20 million
+DEM-01478,Westbrook,2025-10-11,20–40 million
+DEM-01479,Sunrise Colony,2025-09-01,10–20 million
+DEM-01480,Maple Heights,2025-01-29,10–20 million
+DEM-01481,Westbrook,2025-07-13,20–40 million
+DEM-01482,Cedar Park,2025-05-26,5–10 million
+DEM-01483,Rivergate,2025-01-24,5–10 million
+DEM-01484,Cedar Park,2025-10-26,Under 5 million
+DEM-01485,Greenfield,2025-06-24,10–20 million
+DEM-01486,Westbrook,2025-07-02,10–20 million
+DEM-01487,Rivergate,2025-05-06,5–10 million
+DEM-01488,Lakeview,2025-10-31,Under 5 million
+DEM-01489,Lakeview,2025-06-06,Under 5 million
+DEM-01490,Maple Heights,2025-10-03,5–10 million
+DEM-01491,Westbrook,2025-08-05,10–20 million
+DEM-01492,Hillcrest,2025-05-17,Under 5 million
+DEM-01493,Westbrook,2025-01-12,70 million+
+DEM-01494,Cedar Park,2025-07-19,5–10 million
+DEM-01495,Rivergate,2025-09-08,Under 5 million
+DEM-01496,Lakeview,2025-06-22,10–20 million
+DEM-01497,Greenfield,2025-12-08,5–10 million
+DEM-01498,Lakeview,2025-07-06,70 million+
+DEM-01499,Maple Heights,2025-11-22,40–70 million
+DEM-01500,Pine Residency,2025-10-02,5–10 million
+DEM-01501,Old Market,2025-06-02,70 million+
+DEM-01502,Cedar Park,2025-04-26,20–40 million
+DEM-01503,Hillcrest,2025-10-24,Under 5 million
+DEM-01504,Cedar Park,2025-02-04,10–20 million
+DEM-01505,Sunrise Colony,2025-08-07,5–10 million
+DEM-01506,Pine Residency,2025-11-30,40–70 million
+DEM-01507,Sunrise Colony,2025-06-03,10–20 million
+DEM-01508,Sunrise Colony,2025-04-13,10–20 million
+DEM-01509,Old Market,2025-09-21,10–20 million
+DEM-01510,Pine Residency,2025-04-03,40–70 million
+DEM-01511,Lakeview,2025-09-22,40–70 million
+DEM-01512,Sunrise Colony,2025-04-20,20–40 million
+DEM-01513,Greenfield,2025-08-28,5–10 million
+DEM-01514,Lakeview,2025-11-11,40–70 million
+DEM-01515,Hillcrest,2025-10-17,20–40 million
+DEM-01516,Rivergate,2025-04-13,10–20 million
+DEM-01517,Maple Heights,2025-03-19,20–40 million
+DEM-01518,Pine Residency,2025-08-11,10–20 million
+DEM-01519,Greenfield,2025-02-02,20–40 million
+DEM-01520,Greenfield,2025-05-17,40–70 million
+DEM-01521,Lakeview,2025-05-12,20–40 million
+DEM-01522,Old Market,2025-05-03,Under 5 million
+DEM-01523,Maple Heights,2025-05-06,20–40 million
+DEM-01524,Cedar Park,2025-09-06,10–20 million
+DEM-01525,Westbrook,2025-11-28,40–70 million
+DEM-01526,Maple Heights,2025-05-20,5–10 million
+DEM-01527,Old Market,2025-05-23,20–40 million
+DEM-01528,Maple Heights,2025-01-22,70 million+
+DEM-01529,Westbrook,2025-01-11,Under 5 million
+DEM-01530,Hillcrest,2025-06-10,10–20 million
+DEM-01531,Greenfield,2025-07-28,40–70 million
+DEM-01532,Lakeview,2025-02-16,10–20 million
+DEM-01533,Greenfield,2025-03-13,5–10 million
+DEM-01534,Sunrise Colony,2025-09-14,70 million+
+DEM-01535,Sunrise Colony,2025-10-25,70 million+
+DEM-01536,Hillcrest,2025-05-09,10–20 million
+DEM-01537,Rivergate,2025-11-04,5–10 million
+DEM-01538,Greenfield,2025-06-18,40–70 million
+DEM-01539,Pine Residency,2025-05-01,70 million+
+DEM-01540,Old Market,2025-02-24,5–10 million
+DEM-01541,Hillcrest,2025-08-14,10–20 million
+DEM-01542,Greenfield,2025-01-29,10–20 million
+DEM-01543,Cedar Park,2025-02-27,5–10 million
+DEM-01544,Westbrook,2025-12-16,5–10 million
+DEM-01545,Old Market,2025-03-16,10–20 million
+DEM-01546,Pine Residency,2025-06-07,Under 5 million
+DEM-01547,Hillcrest,2025-11-07,Under 5 million
+DEM-01548,Pine Residency,2025-01-28,20–40 million
+DEM-01549,Pine Residency,2025-05-03,5–10 million
+DEM-01550,Cedar Park,2025-11-24,70 million+
+DEM-01551,Cedar Park,2025-12-17,5–10 million
+DEM-01552,Greenfield,2025-08-15,10–20 million
+DEM-01553,Hillcrest,2025-07-21,40–70 million
+DEM-01554,Hillcrest,2025-06-04,Under 5 million
+DEM-01555,Greenfield,2025-05-01,5–10 million
+DEM-01556,Greenfield,2025-03-24,40–70 million
+DEM-01557,Lakeview,2025-11-26,10–20 million
+DEM-01558,Rivergate,2025-02-11,40–70 million
+DEM-01559,Hillcrest,2025-08-30,20–40 million
+DEM-01560,Hillcrest,2025-06-20,20–40 million
+DEM-01561,Greenfield,2025-02-21,40–70 million
+DEM-01562,Pine Residency,2025-09-17,Under 5 million
+DEM-01563,Westbrook,2025-10-08,20–40 million
+DEM-01564,Westbrook,2025-01-15,20–40 million
+DEM-01565,Lakeview,2025-04-05,20–40 million
+DEM-01566,Pine Residency,2025-03-11,Under 5 million
+DEM-01567,Maple Heights,2025-06-06,5–10 million
+DEM-01568,Rivergate,2025-03-22,5–10 million
+DEM-01569,Pine Residency,2025-11-29,20–40 million
+DEM-01570,Greenfield,2025-12-18,10–20 million
+DEM-01571,Hillcrest,2025-08-20,10–20 million
+DEM-01572,Pine Residency,2025-05-14,5–10 million
+DEM-01573,Lakeview,2025-06-17,20–40 million
+DEM-01574,Maple Heights,2025-08-01,10–20 million
+DEM-01575,Cedar Park,2025-07-13,70 million+
+DEM-01576,Greenfield,2025-04-25,Under 5 million
+DEM-01577,Rivergate,2025-10-13,20–40 million
+DEM-01578,Lakeview,2025-02-15,70 million+
+DEM-01579,Maple Heights,2025-12-26,40–70 million
+DEM-01580,Rivergate,2025-11-13,10–20 million
+DEM-01581,Old Market,2025-02-15,70 million+
+DEM-01582,Maple Heights,2025-10-18,Under 5 million
+DEM-01583,Pine Residency,2025-08-11,20–40 million
+DEM-01584,Hillcrest,2025-12-11,10–20 million
+DEM-01585,Old Market,2025-04-15,5–10 million
+DEM-01586,Greenfield,2025-05-17,5–10 million
+DEM-01587,Westbrook,2025-03-08,10–20 million
+DEM-01588,Maple Heights,2025-04-21,70 million+
+DEM-01589,Old Market,2025-12-13,5–10 million
+DEM-01590,Maple Heights,2025-03-16,Under 5 million
+DEM-01591,Hillcrest,2025-05-01,20–40 million
+DEM-01592,Hillcrest,2025-07-09,10–20 million
+DEM-01593,Lakeview,2025-02-13,Under 5 million
+DEM-01594,Maple Heights,2025-06-15,70 million+
+DEM-01595,Cedar Park,2025-04-19,20–40 million
+DEM-01596,Pine Residency,2025-11-02,5–10 million
+DEM-01597,Rivergate,2025-01-31,Under 5 million
+DEM-01598,Hillcrest,2025-08-30,40–70 million
+DEM-01599,Hillcrest,2025-12-10,70 million+
+DEM-01600,Lakeview,2025-01-24,Under 5 million
+DEM-01601,Sunrise Colony,2025-07-15,5–10 million
+DEM-01602,Cedar Park,2025-07-09,5–10 million
+DEM-01603,Hillcrest,2025-01-22,10–20 million
+DEM-01604,Old Market,2025-09-15,10–20 million
+DEM-01605,Cedar Park,2025-08-28,5–10 million
+DEM-01606,Cedar Park,2025-09-29,10–20 million
+DEM-01607,Old Market,2025-06-10,Under 5 million
+DEM-01608,Maple Heights,2025-05-24,20–40 million
+DEM-01609,Hillcrest,2025-05-25,40–70 million
+DEM-01610,Old Market,2025-05-16,10–20 million
+DEM-01611,Westbrook,2025-03-26,5–10 million
+DEM-01612,Hillcrest,2025-03-19,10–20 million
+DEM-01613,Hillcrest,2025-11-22,20–40 million
+DEM-01614,Rivergate,2025-03-18,Under 5 million
+DEM-01615,Maple Heights,2025-08-29,5–10 million
+DEM-01616,Pine Residency,2025-08-12,Under 5 million
+DEM-01617,Hillcrest,2025-09-11,Under 5 million
+DEM-01618,Cedar Park,2025-12-30,10–20 million
+DEM-01619,Westbrook,2025-02-27,40–70 million
+DEM-01620,Greenfield,2025-03-05,10–20 million
+DEM-01621,Maple Heights,2025-05-26,5–10 million
+DEM-01622,Maple Heights,2025-09-18,40–70 million
+DEM-01623,Sunrise Colony,2025-12-06,10–20 million
+DEM-01624,Sunrise Colony,2025-01-03,10–20 million
+DEM-01625,Sunrise Colony,2025-08-02,40–70 million
+DEM-01626,Old Market,2025-09-13,20–40 million
+DEM-01627,Greenfield,2025-01-14,5–10 million
+DEM-01628,Hillcrest,2025-03-04,10–20 million
+DEM-01629,Lakeview,2025-02-24,40–70 million
+DEM-01630,Maple Heights,2025-02-11,10–20 million
+DEM-01631,Pine Residency,2025-09-03,10–20 million
+DEM-01632,Hillcrest,2025-11-01,20–40 million
+DEM-01633,Cedar Park,2025-01-23,20–40 million
+DEM-01634,Hillcrest,2025-06-16,70 million+
+DEM-01635,Hillcrest,2025-10-19,5–10 million
+DEM-01636,Greenfield,2025-11-26,5–10 million
+DEM-01637,Pine Residency,2025-02-06,10–20 million
+DEM-01638,Lakeview,2025-02-17,10–20 million
+DEM-01639,Maple Heights,2025-07-24,Under 5 million
+DEM-01640,Greenfield,2025-03-25,10–20 million
+DEM-01641,Cedar Park,2025-11-28,20–40 million
+DEM-01642,Lakeview,2025-03-03,5–10 million
+DEM-01643,Pine Residency,2025-06-08,40–70 million
+DEM-01644,Lakeview,2025-07-03,20–40 million
+DEM-01645,Greenfield,2025-09-20,5–10 million
+DEM-01646,Westbrook,2025-07-18,10–20 million
+DEM-01647,Sunrise Colony,2025-08-05,Under 5 million
+DEM-01648,Westbrook,2025-07-08,20–40 million
+DEM-01649,Westbrook,2025-08-07,Under 5 million
+DEM-01650,Sunrise Colony,2025-08-26,20–40 million
+DEM-01651,Lakeview,2025-03-21,70 million+
+DEM-01652,Sunrise Colony,2025-11-28,10–20 million
+DEM-01653,Old Market,2025-08-12,Under 5 million
+DEM-01654,Greenfield,2025-06-03,5–10 million
+DEM-01655,Maple Heights,2025-06-03,40–70 million
+DEM-01656,Sunrise Colony,2025-06-01,10–20 million
+DEM-01657,Sunrise Colony,2025-01-24,10–20 million
+DEM-01658,Sunrise Colony,2025-07-31,Under 5 million
+DEM-01659,Lakeview,2025-10-19,40–70 million
+DEM-01660,Cedar Park,2025-10-27,Under 5 million
+DEM-01661,Sunrise Colony,2025-02-28,20–40 million
+DEM-01662,Westbrook,2025-04-04,40–70 million
+DEM-01663,Rivergate,2025-08-02,40–70 million
+DEM-01664,Old Market,2025-10-28,20–40 million
+DEM-01665,Pine Residency,2025-08-19,20–40 million
+DEM-01666,Old Market,2025-04-06,5–10 million
+DEM-01667,Rivergate,2025-11-06,5–10 million
+DEM-01668,Lakeview,2025-08-11,10–20 million
+DEM-01669,Rivergate,2025-03-01,Under 5 million
+DEM-01670,Lakeview,2025-08-24,20–40 million
+DEM-01671,Greenfield,2025-11-05,20–40 million
+DEM-01672,Old Market,2025-11-12,10–20 million
+DEM-01673,Lakeview,2025-12-20,20–40 million
+DEM-01674,Greenfield,2025-02-14,5–10 million
+DEM-01675,Rivergate,2025-02-27,40–70 million
+DEM-01676,Lakeview,2025-04-07,40–70 million
+DEM-01677,Maple Heights,2025-11-29,5–10 million
+DEM-01678,Old Market,2025-11-17,40–70 million
+DEM-01679,Sunrise Colony,2025-02-14,5–10 million
+DEM-01680,Westbrook,2025-08-31,10–20 million
+DEM-01681,Maple Heights,2025-03-20,20–40 million
+DEM-01682,Westbrook,2025-09-06,10–20 million
+DEM-01683,Greenfield,2025-10-27,5–10 million
+DEM-01684,Old Market,2025-07-20,Under 5 million
+DEM-01685,Rivergate,2025-11-19,40–70 million
+DEM-01686,Westbrook,2025-08-01,40–70 million
+DEM-01687,Pine Residency,2025-11-02,20–40 million
+DEM-01688,Hillcrest,2025-01-19,10–20 million
+DEM-01689,Westbrook,2025-10-30,20–40 million
+DEM-01690,Hillcrest,2025-09-07,5–10 million
+DEM-01691,Rivergate,2025-01-10,10–20 million
+DEM-01692,Cedar Park,2025-02-02,5–10 million
+DEM-01693,Lakeview,2025-08-31,Under 5 million
+DEM-01694,Lakeview,2025-11-27,10–20 million
+DEM-01695,Pine Residency,2025-01-11,5–10 million
+DEM-01696,Pine Residency,2025-08-29,10–20 million
+DEM-01697,Old Market,2025-04-23,10–20 million
+DEM-01698,Lakeview,2025-11-05,40–70 million
+DEM-01699,Pine Residency,2025-08-28,5–10 million
+DEM-01700,Old Market,2025-12-31,10–20 million
+DEM-01701,Westbrook,2025-12-11,20–40 million
+DEM-01702,Cedar Park,2025-08-30,20–40 million
+DEM-01703,Greenfield,2025-11-15,5–10 million
+DEM-01704,Lakeview,2025-02-14,20–40 million
+DEM-01705,Maple Heights,2025-04-13,5–10 million
+DEM-01706,Westbrook,2025-08-01,70 million+
+DEM-01707,Westbrook,2025-05-01,5–10 million
+DEM-01708,Rivergate,2025-01-10,10–20 million
+DEM-01709,Old Market,2025-12-13,5–10 million
+DEM-01710,Greenfield,2025-09-15,Under 5 million
+DEM-01711,Rivergate,2025-08-09,Under 5 million
+DEM-01712,Old Market,2025-10-15,5–10 million
+DEM-01713,Old Market,2025-06-24,20–40 million
+DEM-01714,Pine Residency,2025-10-13,5–10 million
+DEM-01715,Maple Heights,2025-12-20,40–70 million
+DEM-01716,Lakeview,2025-02-23,20–40 million
+DEM-01717,Hillcrest,2025-08-13,20–40 million
+DEM-01718,Hillcrest,2025-02-26,70 million+
+DEM-01719,Pine Residency,2025-11-09,20–40 million
+DEM-01720,Hillcrest,2025-10-15,Under 5 million
+DEM-01721,Rivergate,2025-11-19,Under 5 million
+DEM-01722,Maple Heights,2025-07-05,5–10 million
+DEM-01723,Old Market,2025-08-15,20–40 million
+DEM-01724,Westbrook,2025-02-20,5–10 million
+DEM-01725,Cedar Park,2025-03-12,5–10 million
+DEM-01726,Maple Heights,2025-08-01,20–40 million
+DEM-01727,Rivergate,2025-08-31,10–20 million
+DEM-01728,Sunrise Colony,2025-02-13,5–10 million
+DEM-01729,Pine Residency,2025-08-01,10–20 million
+DEM-01730,Lakeview,2025-03-19,20–40 million
+DEM-01731,Sunrise Colony,2025-04-27,5–10 million
+DEM-01732,Westbrook,2025-07-29,40–70 million
+DEM-01733,Hillcrest,2025-09-22,20–40 million
+DEM-01734,Cedar Park,2025-01-16,10–20 million
+DEM-01735,Pine Residency,2025-09-22,70 million+
+DEM-01736,Rivergate,2025-06-11,10–20 million
+DEM-01737,Pine Residency,2025-08-11,Under 5 million
+DEM-01738,Pine Residency,2025-12-05,40–70 million
+DEM-01739,Maple Heights,2025-10-22,Under 5 million
+DEM-01740,Lakeview,2025-12-05,40–70 million
+DEM-01741,Hillcrest,2025-08-03,10–20 million
+DEM-01742,Lakeview,2025-10-11,40–70 million
+DEM-01743,Pine Residency,2025-06-10,40–70 million
+DEM-01744,Rivergate,2025-05-24,40–70 million
+DEM-01745,Lakeview,2025-03-17,20–40 million
+DEM-01746,Westbrook,2025-04-16,40–70 million
+DEM-01747,Lakeview,2025-11-13,20–40 million
+DEM-01748,Pine Residency,2025-11-29,10–20 million
+DEM-01749,Maple Heights,2025-06-04,Under 5 million
+DEM-01750,Sunrise Colony,2025-07-19,20–40 million
+DEM-01751,Pine Residency,2025-03-06,10–20 million
+DEM-01752,Sunrise Colony,2025-04-20,Under 5 million
+DEM-01753,Sunrise Colony,2025-09-24,10–20 million
+DEM-01754,Lakeview,2025-01-12,Under 5 million
+DEM-01755,Pine Residency,2025-10-31,5–10 million
+DEM-01756,Greenfield,2025-06-05,20–40 million
+DEM-01757,Hillcrest,2025-02-26,20–40 million
+DEM-01758,Greenfield,2025-05-13,20–40 million
+DEM-01759,Cedar Park,2025-01-25,20–40 million
+DEM-01760,Hillcrest,2025-08-18,5–10 million
+DEM-01761,Pine Residency,2025-08-21,5–10 million
+DEM-01762,Old Market,2025-10-25,10–20 million
+DEM-01763,Hillcrest,2025-11-18,20–40 million
+DEM-01764,Greenfield,2025-04-30,10–20 million
+DEM-01765,Old Market,2025-10-21,20–40 million
+DEM-01766,Pine Residency,2025-09-24,20–40 million
+DEM-01767,Rivergate,2025-09-22,10–20 million
+DEM-01768,Greenfield,2025-07-04,10–20 million
+DEM-01769,Maple Heights,2025-08-06,40–70 million
+DEM-01770,Rivergate,2025-02-01,10–20 million
+DEM-01771,Maple Heights,2025-04-20,10–20 million
+DEM-01772,Cedar Park,2025-09-27,10–20 million
+DEM-01773,Sunrise Colony,2025-07-22,40–70 million
+DEM-01774,Lakeview,2025-11-22,10–20 million
+DEM-01775,Westbrook,2025-09-08,20–40 million
+DEM-01776,Westbrook,2025-03-25,5–10 million
+DEM-01777,Maple Heights,2025-12-31,10–20 million
+DEM-01778,Hillcrest,2025-09-20,40–70 million
+DEM-01779,Maple Heights,2025-04-19,10–20 million
+DEM-01780,Rivergate,2025-03-22,70 million+
+DEM-01781,Cedar Park,2025-03-02,10–20 million
+DEM-01782,Westbrook,2025-03-03,10–20 million
+DEM-01783,Old Market,2025-09-25,5–10 million
+DEM-01784,Cedar Park,2025-07-11,5–10 million
+DEM-01785,Westbrook,2025-03-15,5–10 million
+DEM-01786,Lakeview,2025-01-25,70 million+
+DEM-01787,Old Market,2025-05-26,5–10 million
+DEM-01788,Greenfield,2025-09-08,Under 5 million
+DEM-01789,Sunrise Colony,2025-02-04,40–70 million
+DEM-01790,Westbrook,2025-10-21,5–10 million
+DEM-01791,Westbrook,2025-06-22,20–40 million
+DEM-01792,Westbrook,2025-11-07,5–10 million
+DEM-01793,Maple Heights,2025-11-22,10–20 million
+DEM-01794,Westbrook,2025-08-18,5–10 million
+DEM-01795,Pine Residency,2025-02-15,20–40 million
+DEM-01796,Lakeview,2025-07-29,10–20 million
+DEM-01797,Hillcrest,2025-06-23,10–20 million
+DEM-01798,Hillcrest,2025-08-15,20–40 million
+DEM-01799,Lakeview,2025-03-26,20–40 million
+DEM-01800,Sunrise Colony,2025-12-29,5–10 million
+DEM-01801,Lakeview,2025-11-26,10–20 million
+DEM-01802,Maple Heights,2025-11-13,10–20 million
+DEM-01803,Pine Residency,2025-10-19,10–20 million
+DEM-01804,Pine Residency,2025-09-15,40–70 million
+DEM-01805,Maple Heights,2025-09-30,5–10 million
+DEM-01806,Rivergate,2025-04-16,5–10 million
+DEM-01807,Pine Residency,2025-10-24,10–20 million
+DEM-01808,Greenfield,2025-11-07,5–10 million
+DEM-01809,Lakeview,2025-09-09,40–70 million
+DEM-01810,Rivergate,2025-08-12,5–10 million
+DEM-01811,Rivergate,2025-09-28,5–10 million
+DEM-01812,Old Market,2025-02-28,70 million+
+DEM-01813,Sunrise Colony,2025-05-27,5–10 million
+DEM-01814,Old Market,2025-02-15,5–10 million
+DEM-01815,Hillcrest,2025-12-14,5–10 million
+DEM-01816,Lakeview,2025-06-16,5–10 million
+DEM-01817,Pine Residency,2025-06-02,10–20 million
+DEM-01818,Cedar Park,2025-07-31,40–70 million
+DEM-01819,Old Market,2025-03-03,Under 5 million
+DEM-01820,Old Market,2025-11-02,10–20 million
+DEM-01821,Westbrook,2025-09-16,10–20 million
+DEM-01822,Maple Heights,2025-02-01,5–10 million
+DEM-01823,Sunrise Colony,2025-02-03,10–20 million
+DEM-01824,Westbrook,2025-04-30,40–70 million
+DEM-01825,Rivergate,2025-10-11,70 million+
+DEM-01826,Lakeview,2025-05-07,20–40 million
+DEM-01827,Lakeview,2025-03-06,5–10 million
+DEM-01828,Westbrook,2025-02-12,40–70 million
+DEM-01829,Sunrise Colony,2025-03-14,10–20 million
+DEM-01830,Hillcrest,2025-05-06,10–20 million
+DEM-01831,Westbrook,2025-10-12,10–20 million
+DEM-01832,Rivergate,2025-08-26,70 million+
+DEM-01833,Lakeview,2025-12-01,70 million+
+DEM-01834,Rivergate,2025-09-04,5–10 million
+DEM-01835,Old Market,2025-12-15,10–20 million
+DEM-01836,Cedar Park,2025-11-20,5–10 million
+DEM-01837,Greenfield,2025-05-25,Under 5 million
+DEM-01838,Pine Residency,2025-10-16,Under 5 million
+DEM-01839,Rivergate,2025-12-24,5–10 million
+DEM-01840,Maple Heights,2025-10-12,70 million+
+DEM-01841,Greenfield,2025-04-18,20–40 million
+DEM-01842,Hillcrest,2025-06-12,40–70 million
+DEM-01843,Hillcrest,2025-11-22,5–10 million
+DEM-01844,Pine Residency,2025-08-20,5–10 million
+DEM-01845,Lakeview,2025-06-14,10–20 million
+DEM-01846,Westbrook,2025-11-03,5–10 million
+DEM-01847,Hillcrest,2025-03-10,20–40 million
+DEM-01848,Rivergate,2025-09-01,Under 5 million
+DEM-01849,Rivergate,2025-03-30,10–20 million
+DEM-01850,Hillcrest,2025-12-27,10–20 million
+DEM-01851,Cedar Park,2025-02-11,20–40 million
+DEM-01852,Lakeview,2025-02-09,10–20 million
+DEM-01853,Hillcrest,2025-12-10,10–20 million
+DEM-01854,Maple Heights,2025-07-12,40–70 million
+DEM-01855,Cedar Park,2025-04-01,40–70 million
+DEM-01856,Greenfield,2025-01-05,5–10 million
+DEM-01857,Cedar Park,2025-04-09,10–20 million
+DEM-01858,Old Market,2025-01-11,20–40 million
+DEM-01859,Lakeview,2025-12-30,10–20 million
+DEM-01860,Rivergate,2025-11-11,20–40 million
+DEM-01861,Greenfield,2025-04-24,5–10 million
+DEM-01862,Westbrook,2025-07-05,Under 5 million
+DEM-01863,Westbrook,2025-12-27,20–40 million
+DEM-01864,Maple Heights,2025-04-11,70 million+
+DEM-01865,Lakeview,2025-02-26,40–70 million
+DEM-01866,Sunrise Colony,2025-09-10,5–10 million
+DEM-01867,Maple Heights,2025-10-17,20–40 million
+DEM-01868,Lakeview,2025-03-31,Under 5 million
+DEM-01869,Maple Heights,2025-02-03,5–10 million
+DEM-01870,Hillcrest,2025-04-27,40–70 million
+DEM-01871,Pine Residency,2025-05-21,5–10 million
+DEM-01872,Lakeview,2025-12-21,20–40 million
+DEM-01873,Lakeview,2025-12-15,10–20 million
+DEM-01874,Westbrook,2025-08-07,20–40 million
+DEM-01875,Hillcrest,2025-01-27,40–70 million
+DEM-01876,Cedar Park,2025-07-28,5–10 million
+DEM-01877,Lakeview,2025-08-27,10–20 million
+DEM-01878,Sunrise Colony,2025-01-23,40–70 million
+DEM-01879,Old Market,2025-05-23,40–70 million
+DEM-01880,Sunrise Colony,2025-06-11,Under 5 million
+DEM-01881,Maple Heights,2025-02-11,40–70 million
+DEM-01882,Greenfield,2025-04-26,70 million+
+DEM-01883,Westbrook,2025-02-08,40–70 million
+DEM-01884,Maple Heights,2025-06-18,5–10 million
+DEM-01885,Lakeview,2025-02-19,Under 5 million
+DEM-01886,Westbrook,2025-01-13,10–20 million
+DEM-01887,Lakeview,2025-06-21,40–70 million
+DEM-01888,Old Market,2025-08-31,5–10 million
+DEM-01889,Cedar Park,2025-01-28,40–70 million
+DEM-01890,Sunrise Colony,2025-05-02,70 million+
+DEM-01891,Pine Residency,2025-11-14,10–20 million
+DEM-01892,Rivergate,2025-08-17,10–20 million
+DEM-01893,Rivergate,2025-02-01,40–70 million
+DEM-01894,Cedar Park,2025-12-22,Under 5 million
+DEM-01895,Maple Heights,2025-08-15,Under 5 million
+DEM-01896,Lakeview,2025-08-10,Under 5 million
+DEM-01897,Lakeview,2025-10-14,Under 5 million
+DEM-01898,Greenfield,2025-07-25,Under 5 million
+DEM-01899,Pine Residency,2025-04-30,40–70 million
+DEM-01900,Pine Residency,2025-11-16,Under 5 million
+DEM-01901,Cedar Park,2025-08-08,40–70 million
+DEM-01902,Lakeview,2025-06-23,20–40 million
+DEM-01903,Lakeview,2025-01-14,10–20 million
+DEM-01904,Cedar Park,2025-04-09,Under 5 million
+DEM-01905,Rivergate,2025-02-04,10–20 million
+DEM-01906,Greenfield,2025-10-21,5–10 million
+DEM-01907,Sunrise Colony,2025-07-01,10–20 million
+DEM-01908,Pine Residency,2025-08-16,5–10 million
+DEM-01909,Maple Heights,2025-01-23,Under 5 million
+DEM-01910,Cedar Park,2025-08-12,10–20 million
+DEM-01911,Lakeview,2025-07-03,5–10 million
+DEM-01912,Greenfield,2025-03-16,5–10 million
+DEM-01913,Cedar Park,2025-06-25,5–10 million
+DEM-01914,Hillcrest,2025-09-23,10–20 million
+DEM-01915,Lakeview,2025-01-30,5–10 million
+DEM-01916,Greenfield,2025-10-14,40–70 million
+DEM-01917,Westbrook,2025-04-11,70 million+
+DEM-01918,Lakeview,2025-04-14,20–40 million
+DEM-01919,Cedar Park,2025-12-08,10–20 million
+DEM-01920,Lakeview,2025-08-28,10–20 million
+DEM-01921,Cedar Park,2025-10-24,10–20 million
+DEM-01922,Cedar Park,2025-06-03,10–20 million
+DEM-01923,Maple Heights,2025-08-21,40–70 million
+DEM-01924,Hillcrest,2025-09-11,5–10 million
+DEM-01925,Rivergate,2025-04-25,20–40 million
+DEM-01926,Westbrook,2025-04-20,5–10 million
+DEM-01927,Pine Residency,2025-06-19,20–40 million
+DEM-01928,Cedar Park,2025-07-24,5–10 million
+DEM-01929,Hillcrest,2025-07-05,Under 5 million
+DEM-01930,Cedar Park,2025-10-12,Under 5 million
+DEM-01931,Old Market,2025-04-10,20–40 million
+DEM-01932,Hillcrest,2025-07-04,Under 5 million
+DEM-01933,Rivergate,2025-04-12,5–10 million
+DEM-01934,Old Market,2025-05-15,20–40 million
+DEM-01935,Cedar Park,2025-10-11,5–10 million
+DEM-01936,Maple Heights,2025-04-01,40–70 million
+DEM-01937,Hillcrest,2025-01-11,40–70 million
+DEM-01938,Maple Heights,2025-12-02,20–40 million
+DEM-01939,Maple Heights,2025-04-18,5–10 million
+DEM-01940,Old Market,2025-07-10,20–40 million
+DEM-01941,Hillcrest,2025-11-16,40–70 million
+DEM-01942,Greenfield,2025-02-03,Under 5 million
+DEM-01943,Greenfield,2025-03-08,20–40 million
+DEM-01944,Maple Heights,2025-07-13,20–40 million
+DEM-01945,Cedar Park,2025-08-08,70 million+
+DEM-01946,Old Market,2025-01-24,20–40 million
+DEM-01947,Lakeview,2025-10-02,5–10 million
+DEM-01948,Maple Heights,2025-05-07,Under 5 million
+DEM-01949,Pine Residency,2025-03-06,40–70 million
+DEM-01950,Hillcrest,2025-09-08,5–10 million
+DEM-01951,Rivergate,2025-08-29,20–40 million
+DEM-01952,Lakeview,2025-03-27,10–20 million
+DEM-01953,Pine Residency,2025-11-27,20–40 million
+DEM-01954,Cedar Park,2025-09-23,10–20 million
+DEM-01955,Cedar Park,2025-07-11,10–20 million
+DEM-01956,Westbrook,2025-09-11,10–20 million
+DEM-01957,Sunrise Colony,2025-11-23,40–70 million
+DEM-01958,Sunrise Colony,2025-01-19,5–10 million
+DEM-01959,Hillcrest,2025-08-20,40–70 million
+DEM-01960,Cedar Park,2025-06-06,10–20 million
+DEM-01961,Cedar Park,2025-03-22,70 million+
+DEM-01962,Cedar Park,2025-10-09,Under 5 million
+DEM-01963,Pine Residency,2025-06-01,10–20 million
+DEM-01964,Cedar Park,2025-10-26,Under 5 million
+DEM-01965,Sunrise Colony,2025-06-22,10–20 million
+DEM-01966,Westbrook,2025-07-29,10–20 million
+DEM-01967,Westbrook,2025-05-20,10–20 million
+DEM-01968,Maple Heights,2025-04-30,5–10 million
+DEM-01969,Rivergate,2025-02-12,5–10 million
+DEM-01970,Sunrise Colony,2025-10-07,20–40 million
+DEM-01971,Pine Residency,2025-04-27,Under 5 million
+DEM-01972,Rivergate,2025-01-20,10–20 million
+DEM-01973,Cedar Park,2025-12-12,5–10 million
+DEM-01974,Old Market,2025-12-16,40–70 million
+DEM-01975,Maple Heights,2025-11-06,70 million+
+DEM-01976,Hillcrest,2025-10-06,40–70 million
+DEM-01977,Rivergate,2025-06-03,5–10 million
+DEM-01978,Cedar Park,2025-07-26,70 million+
+DEM-01979,Greenfield,2025-12-02,Under 5 million
+DEM-01980,Lakeview,2025-03-18,40–70 million
+DEM-01981,Old Market,2025-04-18,10–20 million
+DEM-01982,Sunrise Colony,2025-10-10,20–40 million
+DEM-01983,Pine Residency,2025-08-25,10–20 million
+DEM-01984,Rivergate,2025-04-07,10–20 million
+DEM-01985,Hillcrest,2025-08-02,5–10 million
+DEM-01986,Westbrook,2025-10-13,Under 5 million
+DEM-01987,Maple Heights,2025-03-07,5–10 million
+DEM-01988,Pine Residency,2025-09-13,40–70 million
+DEM-01989,Greenfield,2025-06-23,5–10 million
+DEM-01990,Westbrook,2025-07-26,20–40 million
+DEM-01991,Lakeview,2025-06-03,5–10 million
+DEM-01992,Rivergate,2025-01-17,40–70 million
+DEM-01993,Maple Heights,2025-06-19,10–20 million
+DEM-01994,Pine Residency,2025-11-08,10–20 million
+DEM-01995,Cedar Park,2025-07-15,5–10 million
+DEM-01996,Cedar Park,2025-10-01,10–20 million
+DEM-01997,Westbrook,2025-06-18,10–20 million
+DEM-01998,Westbrook,2025-06-05,Under 5 million
+DEM-01999,Rivergate,2025-10-11,5–10 million
+DEM-02000,Greenfield,2025-11-05,10–20 million
